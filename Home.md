@@ -1,7 +1,7 @@
 # Welcome to the jaguar wiki!
 
 Jaguar is a server-side framework for Dart.<br>
-It's help you to keep your focus on your code.<br>
+It's help you to keep you focus on your code.<br>
 Jaguar use generation to optimize all your request to be as quick as possible.
 
 In this wiki you find all the information about how to use Jaguar, if some part need more love please fill an [issue](https://github.com/Jaguar-dart/jaguar/issues/new) :)
