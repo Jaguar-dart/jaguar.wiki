@@ -16,11 +16,12 @@ We will add link to the following summary when chapter become available.
 ## Summary
 
 1. Getting Started
-2. Built-in Annotation
+2. Configuration
+3. Built-in Annotation
   1. Api
   2. Route
   3. Group
-3. Interceptor
+4. Interceptor
   1. Pre Interceptor
   2. Post Interceptor
 5. How to write you own Pre/Post Interceptor
