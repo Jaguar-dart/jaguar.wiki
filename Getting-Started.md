@@ -5,8 +5,6 @@ First you need to install jaguar binary with :
 
 # Create a new project
 
-Jaguar doesn't have (currently) command line interface for creating a project.
+Jaguar doesn't have (currently) command line interface for creating a project.<br>
 
-So you will need a basic dart configuration architecture plus a `jaguar.yaml` configuration file.
-
-You can find a boilerplate [here](https://github.com/Jaguar-dart/boilerplate) 
+The easiest way to get started is to clone the [boilerplate repos](https://github.com/Jaguar-dart/boilerplate) and start !
