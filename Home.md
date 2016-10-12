@@ -15,7 +15,7 @@ We will add link to the following summary when chapter become available.
 
 ## Summary
 
-1. Getting Started
+1. [Getting Started](https://github.com/Jaguar-dart/jaguar/wiki/Getting-Started)
 2. Configuration
 3. Built-in Annotation
   1. Api
