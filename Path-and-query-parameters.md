@@ -19,7 +19,7 @@ Here is an example :
 ```dart
 @Get(path: '/books')
 Future<Response<String>> updateBook(Context ctx) async {
-  // get the queryParams id
+  // get the queryParams from
   String from = ctx.queryParams.getInt('from');
 }
 ```
