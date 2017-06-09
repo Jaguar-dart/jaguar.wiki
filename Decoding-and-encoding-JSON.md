@@ -1,6 +1,7 @@
 ## Decoding json
 
 Decoding json is simple in jaguar.
+
 In order to do that we have create some method on the `Request` object called `bodyAsJson`, `bodyAsJsonMap` and `bodyAsJsonList`.
 
 Here is an example :
@@ -15,8 +16,11 @@ Future<Response<String>> addBook(Context ctx) async {
 ## Encoding json
 
 Encoding json is also simple.
+
 The Response object has a `json` method that allow you to easily send json.
+
 This method take a parameter that must be a `List` or a `Map`.
+
 The method use `JSON.encode` under the hood.
 
 Here is an example :
