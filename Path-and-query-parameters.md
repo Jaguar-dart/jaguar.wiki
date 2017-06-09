@@ -23,7 +23,7 @@ Here is an example :
   @Get(path: '/books')
   Future<Response<String>> getBooks(Context ctx) async {
     // get the queryParams from
-    String from = ctx.queryParams.getInt('from');
+    int from = ctx.queryParams.getInt('from');
   }
 ...
 ```
