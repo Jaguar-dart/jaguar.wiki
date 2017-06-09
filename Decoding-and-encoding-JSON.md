@@ -12,11 +12,13 @@ and `bodyAsJsonList` return a `List`
 
 Here is an example :
 ```dart
-Future<Response<String>> addBook(Context ctx) async {
-  // Decode request body as JSON Map
-  final Map<String, dynamic> json = await ctx.req.bodyAsJsonMap();
-  ...
-}
+...
+  Future<Response<String>> addBook(Context ctx) async {
+    // Decode request body as JSON Map
+    final Map<String, dynamic> json = await ctx.req.bodyAsJsonMap();
+    ...
+  }
+...
 ```
 
 ## Encoding json
@@ -31,9 +33,11 @@ The method use `JSON.encode` under the hood so you can pass a `Map` or a `List` 
 
 Here is an example :
 ```dart
-Future<Response<String>> addBook(Context ctx) async {
-  ...
-  // myJson is Map or a List
-  return Response.json(myJson);
-}
+...
+  Future<Response<String>> addBook(Context ctx) async {
+    ...
+    // myJson is Map or a List
+    return Response.json(myJson);
+  }
+...
 ```
