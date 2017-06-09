@@ -23,6 +23,7 @@ Here is an example :
 ```dart
 Future<Response<String>> addBook(Context ctx) async {
   ...
+  // myJson is Map or a List
   return Response.json(myJson);
 }
 ```
