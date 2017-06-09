@@ -7,7 +7,7 @@ Here is an example :
 ...
   @Post(path: '/update_book/:id')
   Future<Response<String>> updateBook(Context ctx) async {
-    // get the queryParams id
+    // get the pathParams id
     String id = ctx.pathParams.get('id');
   }
 ...
