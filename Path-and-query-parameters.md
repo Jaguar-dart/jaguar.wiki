@@ -4,11 +4,13 @@ To get path parameter we will use `queryParams` object in the `Context` object.
 
 Here is an example :
 ```dart
-@Post(path: '/update_book/:id')
-Future<Response<String>> updateBook(Context ctx) async {
-  // get the queryParams id
-  String id = ctx.pathParams.get('id');
-}
+...
+  @Post(path: '/update_book/:id')
+  Future<Response<String>> updateBook(Context ctx) async {
+    // get the queryParams id
+    String id = ctx.pathParams.get('id');
+  }
+...
 ```
 
 ## Query parameters
@@ -17,11 +19,13 @@ To get query parameter we will also use `pathParams` that is also inside the `Co
 
 Here is an example :
 ```dart
-@Get(path: '/books')
-Future<Response<String>> updateBook(Context ctx) async {
-  // get the queryParams from
-  String from = ctx.queryParams.getInt('from');
-}
+...
+  @Get(path: '/books')
+  Future<Response<String>> updateBook(Context ctx) async {
+    // get the queryParams from
+    String from = ctx.queryParams.getInt('from');
+  }
+...
 ```
 
 `pathParams` and `queryParams` are both extended from `DynamicDottableMap` which is extended from `DottableMap`.
