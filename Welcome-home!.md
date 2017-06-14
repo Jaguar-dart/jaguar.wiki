@@ -1,4 +1,4 @@
-Jaguar is a batteries included, production ready server framework built for speed, simplicity and extensiblity
+*Jaguar* is a batteries included, production ready server framework built for speed, simplicity and extensiblity
 
 # Getting started
 
