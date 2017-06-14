@@ -82,7 +82,7 @@ Note how db object is injected into into the request context by returning it in 
 
 Note how `post` and `onException` methods are used to clean up the aquired resources.
 
-```
+```dart
 /// Interceptor to connect to MongoDb and manage connection pool
 ///
 /// Creates new MongoDb connection on [pre] and closes the connection on [post]
