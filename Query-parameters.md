@@ -1,6 +1,8 @@
 ## Introduction
 
-Query parameters are sent as part of the URL following the `?`.
+Query parameters are sent as name-value pairs as part of the URL following the `?`.
+
+**Example:**
 
 POST example.com/todo/1234?**name=jaguar&message=hello&at=5**
 
