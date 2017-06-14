@@ -54,6 +54,14 @@ The `post` method of the interceptor is called after the route handler execution
     2. Locks
     3. etc
 
+# Chaining
+
+Each route can be wrapped with multiple interceptors. Interceptors execute strictly in the order in which they are defined.
+
+For example, lets assume route `getUser` has `mongoDb`, `authoriser` and `throttle` interceptors wrapped around it. The execution flow would look like:
+
+mongoDb.pre --> authoriser.pre --> throttle.pre -> **getUser** -> throttle.post -> authoriser.post --> mongoDb.post
+
 # On exception
 
 `onException` method of `Interceptor` is called when the `post` method hasn't been called yet and an exception has been thrown in the route chain. `onException` method offers a way to release any resources aquired in interceptor constructor or `pre` method.
