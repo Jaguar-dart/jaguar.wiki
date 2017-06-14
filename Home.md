@@ -42,7 +42,3 @@ Jaguar is a batteries included, production ready server framework built for spee
 
 > TODO
 
-## Summary
-
-1. [Getting Started](https://github.com/Jaguar-dart/jaguar/wiki/Getting-Started)
-
