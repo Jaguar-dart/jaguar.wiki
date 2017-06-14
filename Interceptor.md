@@ -45,14 +45,14 @@ Response<String> routeHandler(Context ctx) {
 The `post` method of the interceptor is called after the route handler execution. Post method is often used to:
 
 1. Alter the `Response` of the request
-  1. Response value itself. For example: serialization of dart objects.
-  2. Add headers
-  3. Add cookies
-  4. etc
+    1. Response value itself. For example: serialization of dart objects.
+    2. Add headers
+    3. Add cookies
+    4. etc
 2. Release resources aquired in interceptor constructor or `pre` method
-  1. Database connection
-  2. Locks
-  3. etc
+    1. Database connection
+    2. Locks
+    3. etc
 
 # On exception
 
