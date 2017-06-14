@@ -2,6 +2,8 @@
 
 Path parameters are segments of the request path that can be parsed for usage in route handlers and interceptors.
 
+**Example:**
+
 GET example.com/todo/**1234**?name=jaguar&message=hello&at=5
 
 One of many applications of Path parameters is encoding ID of the resource being accessed. In the above example, a todo item with id `1234` is requested. To extract the ID from the path, one can specify the route as:
