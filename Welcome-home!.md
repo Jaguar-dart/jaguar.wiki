@@ -1,42 +1,42 @@
 *Jaguar* is a batteries included, production ready server framework built for speed, simplicity and extensiblity
 
-# Getting started
+# 1 Getting started
 
-## Installing Dart and Intellij IDE
-
-> TODO
-
-## Examples repository
+## 1.1 Installing Dart and Intellij IDE
 
 > TODO
 
-## Getting started tutorial
-
-# Basics
-
-## Routing
+## 1.2 Examples repository
 
 > TODO
 
-## Sessions, Authentication and Authorization
+## 1.3 Getting started tutorial
+
+# 2 Basics
+
+## 2.1 Routing
 
 > TODO
 
-## Database
-
-### MongoDb
+## 2.2 Sessions, Authentication and Authorization
 
 > TODO
 
-### PostgreSQL
+## 2.3 Database
+
+### 2.3.1 MongoDb
 
 > TODO
 
-### MySQL
+### 2.3.2 PostgreSQL
 
 > TODO
 
-### ORM
+### 2.3.3 MySQL
+
+> TODO
+
+### 2.3.4 ORM
 
 > TODO
 
