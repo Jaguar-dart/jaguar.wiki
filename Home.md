@@ -1,17 +1,46 @@
-# Welcome to the jaguar wiki!
+# Welcome
 
-Jaguar is a server-side framework for Dart.<br>
-It's help you to keep you focus on your code.<br>
-Jaguar use generation to optimize all your request to be as quick as possible.
+Jaguar is a batteries included, production ready server framework built for speed, simplicity and extensiblity
 
-In this wiki you find all the information about how to use Jaguar, if some part need more love please fill an [issue](https://github.com/Jaguar-dart/jaguar/issues/new) :)
+# Getting started
 
+## Installing Dart and Intellij IDE
 
-## Warning
+> TODO
 
-This wiki doesn't cover all the Jaguar framework right now but we are working on it :)<br>
-We will add link to the following summary when chapter become available.
+## Examples repository
 
+> TODO
+
+## Getting started tutorial
+
+# Basics
+
+## Routing
+
+> TODO
+
+## Sessions, Authentication and Authorization
+
+> TODO
+
+## Database
+
+### MongoDb
+
+> TODO
+
+### PostgreSQL
+
+> TODO
+
+### MySQL
+
+> TODO
+
+### ORM
+
+> TODO
 
 ## Summary
 
