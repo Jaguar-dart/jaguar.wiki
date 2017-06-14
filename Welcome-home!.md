@@ -16,27 +16,41 @@
 
 ## 2.1 Routing
 
-> TODO
-
-## 2.2 Sessions, Authentication and Authorization
-
-> TODO
-
-## 2.3 Database
-
-### 2.3.1 MongoDb
-
-> TODO
-
-### 2.3.2 PostgreSQL
+* Route handlers
+* Request object
+* Response object
+* Context object
+* Path parameters
+* Query parameters
+* Using Interceptors and Interceptor results
+* Context variables
+* Writing new Interceptors
 
 > TODO
 
-### 2.3.3 MySQL
+## 2.2 Serialization
 
 > TODO
 
-### 2.3.4 ORM
+## 2.3 Sessions, Authentication and Authorization
+
+> TODO
+
+## 2.4 Database
+
+### 2.4.1 MongoDb
+
+> TODO
+
+### 2.4.2 PostgreSQL
+
+> TODO
+
+### 2.4.3 MySQL
+
+> TODO
+
+### 2.4.4 ORM
 
 > TODO
 
