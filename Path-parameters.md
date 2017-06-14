@@ -12,7 +12,7 @@ One of many applications of Path parameters is encoding ID of the resource being
 
 Check the *Pathparameters* section below for more information about how to specify and obtain Path parameters using Jaguar.
 
-## Path parameters
+## Accesing Path parameters in Jaguar
 
 To get path parameter we will use `queryParams` object in the `Context` object.
 
@@ -27,6 +27,7 @@ Here is an example :
 ...
 ```
 
+## Type conversion
 `pathParams` are both extended from `DynamicDottableMap` which is extended from `DottableMap`.
 
 So this object have the following method as convenient :
