@@ -60,13 +60,13 @@ Each route can be wrapped with multiple interceptors. Interceptors execute stric
 
 For example, lets assume route `getUser` has `mongoDb`, `authoriser` and `throttle` interceptors wrapped around it. The execution flow would look like:
 
-mongoDb.pre   
-&nbsp;&nbsp;&nbsp;&nbsp;authoriser.pre  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;throttle.pre  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**getUser**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;throttle.post    
-&nbsp;&nbsp;&nbsp;&nbsp;authoriser.post    
-mongoDb.post  
+> mongoDb.pre   
+> &nbsp;&nbsp;&nbsp;&nbsp;authoriser.pre  
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;throttle.pre  
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**getUser**  
+> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;throttle.post    
+> &nbsp;&nbsp;&nbsp;&nbsp;authoriser.post    
+> mongoDb.post  
 
 # On exception
 
