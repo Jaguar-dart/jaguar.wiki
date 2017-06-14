@@ -12,7 +12,7 @@ Query parameters are also used to send extra parameters for the request.
 
 Check the *Query parameters* section below for more information about how to obtain Query parameters using Jaguar.
 
-## Query parameters
+## Accessing Query parameters
 
 To get query parameter we will also use `pathParams` that is also inside the `Context` object.
 
@@ -27,6 +27,7 @@ Here is an example :
 ...
 ```
 
+## Type conversion
 `queryParams` are both extended from `DynamicDottableMap` which is extended from `DottableMap`.
 
 So this object have the following method as convenient :
