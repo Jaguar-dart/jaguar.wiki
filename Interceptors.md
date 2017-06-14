@@ -73,3 +73,73 @@ For example, lets assume route `getUser` has `mongoDb`, `authoriser` and `thrott
 `onException` method of `Interceptor` is called when the `post` method hasn't been called yet and an exception has been thrown in the route chain. `onException` method offers a way to release any resources aquired in interceptor constructor or `pre` method.
 
 `onException` along with `post` in Jaguar provides a safe environment that doesn't leak memory, database connections, etc.
+
+# Example1: MongoDb interceptor
+
+MongoDb intercpetor shown below implements all of `pre`, `post` and `onException` methods. 
+
+Note how db object is injected into into the request context by returning it in `pre` method.
+
+Note how `post` and `onException` methods are used to clean up the aquired resources.
+
+```
+/// Interceptor to connect to MongoDb and manage connection pool
+///
+/// Creates new MongoDb connection on [pre] and closes the connection on [post]
+/// or [onException].
+///
+/// Parameters:
+///   [mongoUri]: URI of mongo server
+///   [poolSize]: size of the connection pool
+///   [writeConcern]: write concern used when connecting to the db
+class MongoDb extends Interceptor {
+  /// URI of mongo server to connect to
+  final String mongoUri;
+
+  /// size of the connection pool
+  final int poolSize;
+
+  /// write concern used when connecting to the db
+  final mongo.WriteConcern writeConcern;
+
+  /// The connection pool
+  MongoDbPool _pool;
+
+  /// The connection
+  ManagedConnection<mongo.Db> _managedConnection;
+
+  /// Returns the mongodb connection
+  mongo.Db get conn => _managedConnection?.conn;
+
+  MongoDb(this.mongoUri,
+      {this.writeConcern: mongo.WriteConcern.ACKNOWLEDGED, this.poolSize: 10});
+
+  /// Establishes a connection to mongodb server on route entry
+  Future<mongo.Db> pre(Context ctx) async {
+    _pool = new MongoDbPool.Named(mongoUri,
+        poolSize: poolSize, writeConcern: writeConcern);
+    _managedConnection = await _pool.getConnection();
+    return conn;
+  }
+
+  /// Closes the connection on route exit
+  FutureOr<Response> post(Context ctx, Response inResp) {
+    _releaseConn();
+    return null;
+  }
+
+  /// Closes the connection in case an exception occurs in route chain before
+  /// [post] is called
+  Future<Null> onException() async {
+    _releaseConn();
+  }
+
+  /// Releases connection
+  void _releaseConn() {
+    if (_managedConnection != null) {
+      _pool.releaseConnection(_managedConnection);
+      _managedConnection = null;
+    }
+  }
+}
+```
