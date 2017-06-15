@@ -27,14 +27,35 @@ Here is an example :
 ...
 ```
 
-## Type conversion
-`queryParams` are both extended from `DynamicDottableMap` which is extended from `DottableMap`.
+## DynamicDottableMap
+`queryParams` is of type `QueryParams`, which is extended from `DynamicDottableMap`. This offers some nice features like:
+1. Type conversion  
+2. Query parameters as properties  
 
-So this object have the following method as convenient :
-- `get`
-- `getInt`
-- `getDouble`
-- `getNum`
-- `getBool`
+### Type conversion
+`DynamicDottableMap` provides convenience methods to convert query parameter value to built-in type.
 
-This five method take the same type of parameters first the key as a String and second a default value is the key doesn't exist.
+* `get`  
+Returns query parameter as `String`
+* `getInt`
+Converts and returns query parameter as `int`
+* `getDouble`
+Converts and returns query parameter as `double`
+* `getNum`
+Converts and returns query parameter as `num`
+* `getBool`
+Converts and returns query parameter as `bool`
+
+All these methods take an optional `defaultValue` argument, which is returned if the conversion of the query parameter fails.
+
+### Query parameters as properties
+`DynamicDottableMap` allows accessing query parameter values like they are properties on the `queryParams` object.
+
+**Example:**
+```dart
+  @Put(path: '/book/:id')
+  Future<Response<String>> updateBook(Context ctx) async {
+    // get the query parameter as property
+    String from = ctx.queryParams.from;
+  }
+```
