@@ -46,7 +46,7 @@
 
 * [Establish connection using Interceptor](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection-using-Interceptor)
 * [Establish connection manually](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection-manually)
-* Insert a document
+* [Insert a document](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Insert-a-record)
 * Get a document by Id
 * Get all documents
 * Update a document
