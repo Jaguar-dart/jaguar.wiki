@@ -31,3 +31,9 @@ The `Response` class has a `json` static method that takes a Dart built-in objec
     return Response.json(myJson);
   }
 ```
+
+## Advanced serialization techniques
+
+In this article, we only discussed about serializing and deserializing to Dart built-in objects. Refer the following article to learn about how to use `jaguar_serializer` to serialize and deserialize any Dart object:
+
+> TODO
