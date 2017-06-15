@@ -44,6 +44,9 @@
 
 ### 2.4.1 MongoDb
 
+* [Establish connection using Interceptor](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection-using-Interceptor)
+* [Establish connection manually](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection-manually)
+
 > TODO
 
 ### 2.4.2 PostgreSQL
