@@ -38,7 +38,9 @@ Multiple path parameters can be defined in a path.
 ```
 
 ## DynamicDottableMap
-`pathParams` is of type `PathParams`, which is extended from `DynamicDottableMap`.
+`pathParams` is of type `PathParams`, which is extended from `DynamicDottableMap`. This offers some nice features like:
+1. Type conversion  
+2. Path parameters as properties  
 
 ### Type conversion
 `DynamicDottableMap` provides convenience methods to convert path parameter value to built-in type.
