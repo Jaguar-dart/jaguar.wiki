@@ -15,7 +15,7 @@ class TodoApi {
   @Get(path: '/:id')
   Future<Response<String>> getById(Context ctx) async {
     String id = ctx.pathParams.id;
-    final db = new mgo.Db('mongodb://localhost:27017/myproject');
+    final db = new mgo.Db(mongoUrl);
     await db.open();
     ...
     await db.close();
