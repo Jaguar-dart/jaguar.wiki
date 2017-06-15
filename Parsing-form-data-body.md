@@ -37,5 +37,3 @@ Future<Response<String>> updateBook(Context ctx) async {
   ...
 }
 ```
-
-> TODO
