@@ -6,7 +6,7 @@
 
 # Establish connection
 
-`jaguar_mongo` package provides `MongoDb` interceptor to establish a connection before the route handler and release the connection after the route handler. `MongoDb` interceptor accepts URL to mongo database.
+`jaguar_mongo` package provides `MongoDB` interceptor to establish a connection before the route handler and release the connection after the route handler. `MongoDB` interceptor accepts URL to mongo database.
 
 ```dart
 const String mongoUrl = 'mongo://...'; // MongoDb URL
@@ -16,7 +16,11 @@ const String mongoUrl = 'mongo://...'; // MongoDb URL
 class TodoApi {
   MongoDB mongo(Context ctx) => new MongoDb(mongoUrl);
 
-  //TODO route handlers go here
+  @Post()
+  Future<Response<String>> insert(Context ctx) async {
+    final mgo.Db db = ctx.getInput(MongoDB);
+    ...
+  }
 }
 ```
 
