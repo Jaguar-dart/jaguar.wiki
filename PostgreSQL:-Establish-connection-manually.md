@@ -14,7 +14,7 @@ class TodoApi {
   @Get(path: '/:id')
   Future<Response<String>> getById(Context ctx) async {
     String id = ctx.pathParams.id;
-    final db = pg.connect(postgreUrl);
+    final pg.Connection db = pg.connect(postgreUrl);
     ...
     db.close();
     ...
