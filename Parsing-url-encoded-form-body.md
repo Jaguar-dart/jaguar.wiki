@@ -4,7 +4,7 @@ Jaguar has built-in support to parse HTTP requests with content type `applicatio
 ```dart
 @Post(path: '/book/')
 Future<Response<String>> updateBook(Context ctx) async {
-  Map<String, String> body = await ctx.bodyAsUrlEncodedForm();
+  Map<String, String> body = await ctx.req.bodyAsUrlEncodedForm();
   String name = body['name'];
   ...
 }
