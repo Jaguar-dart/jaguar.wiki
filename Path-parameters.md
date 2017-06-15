@@ -6,37 +6,64 @@ Path parameters are segments of the request path that can be parsed for usage in
 
 GET example.com/todo/**1234**?name=jaguar&message=hello&at=5
 
-One of many applications of Path parameters is encoding ID of the resource being accessed. In the above example, a todo item with id `1234` is requested. To extract the ID from the path, one can specify the route as:
+One of many applications of Path parameters is encoding ID of the resource being accessed. In the above example, a todo item with id `1234` is requested. 
 
+## Defining parameters in the path
+
+A path parameter shall be defined as a path segment in the route path by prefixing the name of the path parameter with `:` character.
+
+**Example:**
 ```
 @Get(path: '/todo/:id')
 ```
 
-Check the *Pathparameters* section below for more information about how to specify and obtain Path parameters using Jaguar.
+Multiple path parameters can be defined in a path.
 
-## Accesing Path parameters in Jaguar
-
-To get path parameter we will use `queryParams` object in the `Context` object.
-
-Here is an example :
-```dart
-...
-  @Post(path: '/update_book/:id')
-  Future<Response<String>> updateBook(Context ctx) async {
-    // get the pathParams id
-    String id = ctx.pathParams.get('id');
-  }
-...
+**Example:**
+```
+@Get(path: '/todo/:id/:action')
 ```
 
-## Type conversion
-`pathParams` are both extended from `DynamicDottableMap` which is extended from `DottableMap`.
+## Accessing Path parameters
 
-So this object have the following method as convenient :
-- `get`
-- `getInt`
-- `getDouble`
-- `getNum`
-- `getBool`
+`pathParams` method on `Context` object shall be used to obtain value of the path parameter by name.
 
-This five method take the same type of parameters first the key as a String and second a default value is the key doesn't exist.
+**Example:**
+```dart
+  @Put(path: '/book/:id')
+  Future<Response<String>> updateBook(Context ctx) async {
+    // get the path parameter by name
+    String id = ctx.pathParams.get('id');
+  }
+```
+
+## DynamicDottableMap
+`pathParams` is of type `PathParams`, which is extended from `DynamicDottableMap`.
+
+### Type conversion
+`DynamicDottableMap` provides convenience methods to convert path parameter value to built-in type.
+
+* `get`  
+Returns path parameter as `String`
+* `getInt`
+Converts and returns path parameter as `int`
+* `getDouble`
+Converts and returns path parameter as `double`
+* `getNum`
+Converts and returns path parameter as `num`
+* `getBool`
+Converts and returns path parameter as `bool`
+
+All these methods take an optional `defaultValue` argument, which is returned if the conversion of the path parameter fails.
+
+### Path parameters as properties
+`DynamicDottableMap` allows accessing path parameter values like they are properties on the `pathParams` object.
+
+**Example:**
+```dart
+  @Put(path: '/book/:id')
+  Future<Response<String>> updateBook(Context ctx) async {
+    // get the path parameter as property
+    String id = ctx.pathParams.id;
+  }
+```
