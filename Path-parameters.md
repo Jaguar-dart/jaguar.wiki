@@ -58,6 +58,14 @@ Converts and returns path parameter as `bool`
 
 All these methods take an optional `defaultValue` argument, which is returned if the conversion of the path parameter fails.
 
+**Example:**
+```dart
+  @Put(path: '/book/:id')
+  Future<Response<String>> updateBook(Context ctx) async {
+    // get the path parameter by name
+    int id = ctx.pathParams.getInt('id', 0);
+  }
+
 ### Path parameters as properties
 `DynamicDottableMap` allows accessing path parameter values like they are properties on the `pathParams` object.
 
