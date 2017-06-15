@@ -10,7 +10,7 @@ Decoding JSON from the request body and writing encoded JSON to the response are
 3. `bodyAsJson`
     Deserializes request body into Dart Map
 
-Here is an example :
+**Example:**  
 ```dart
 ...
   Future<Response<String>> addBook(Context ctx) async {
