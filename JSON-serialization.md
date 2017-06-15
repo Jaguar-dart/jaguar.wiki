@@ -36,4 +36,4 @@ The `Response` class has a `json` static method that takes a Dart built-in objec
 
 In this article, we only discussed about serializing and deserializing to Dart built-in objects. Refer the following article to learn about how to use `jaguar_serializer` to serialize and deserialize any Dart object:
 
-> TODO
+[JSON serialization using jaguar_serializer](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization-using-jaguar_serializer)
