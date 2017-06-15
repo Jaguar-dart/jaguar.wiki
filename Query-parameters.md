@@ -14,17 +14,15 @@ Check the *Query parameters* section below for more information about how to obt
 
 ## Accessing Query parameters
 
-To get query parameter we will also use `pathParams` that is also inside the `Context` object.
+`queryParams` method on `Context` object shall be used to obtain value of the query parameter by name.
 
-Here is an example :
+**Example:**
 ```dart
-...
   @Get(path: '/books')
   Future<Response<String>> getBooks(Context ctx) async {
     // get the queryParams from
-    int from = ctx.queryParams.getInt('from');
+    String from = ctx.queryParams.get('from');
   }
-...
 ```
 
 ## DynamicDottableMap
@@ -46,7 +44,16 @@ Converts and returns query parameter as `num`
 * `getBool`
 Converts and returns query parameter as `bool`
 
-All these methods take an optional `defaultValue` argument, which is returned if the conversion of the query parameter fails.
+All these methods take an optional `defaultValue` argument, which is returned if the conversion of the query parameter fails.  
+
+**Example:**
+```dart
+  @Get(path: '/books')
+  Future<Response<String>> getBooks(Context ctx) async {
+    // get the queryParams from
+    int from = ctx.queryParams.getInt('from', 0);
+  }
+```
 
 ### Query parameters as properties
 `DynamicDottableMap` allows accessing query parameter values like they are properties on the `queryParams` object.
