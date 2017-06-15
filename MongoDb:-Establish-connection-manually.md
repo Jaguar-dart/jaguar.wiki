@@ -8,7 +8,7 @@
 `open` method on `Db` object is used to establish connection to mongo database. `close` method on `Db` object is used to release the connection at the end of the route handler.
 
 ```dart
-const String mongoUrl = 'mongo://...'; // MongoDb URL
+const String mongoUrl = 'mongodb://localhost:27017/myproject'; // MongoDb URL
 
 @Api(path: '/api/todos')
 class TodoApi {
