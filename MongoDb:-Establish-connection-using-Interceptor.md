@@ -23,7 +23,3 @@ class TodoApi {
   }
 }
 ```
-
-> TODO
-
-> TODO
