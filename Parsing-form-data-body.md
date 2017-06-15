@@ -22,8 +22,8 @@ Field has `Stream<String>` value
 
 **Example:**
 ```dart
-@Post(path: '/book/')
-Future<Response<String>> updateBook(Context ctx) async {
+@Post(path: '/upload/')
+Future<Response<String>> upload(Context ctx) async {
   Map<String, FormField> body = await ctx.req.bodyAsFormData();
   if(body['file'] is! BinaryFormField) {
     throw new Exception("Invalid data submitted!");
