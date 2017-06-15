@@ -24,7 +24,7 @@
 * Query parameters
 * Using Interceptors and Interceptor results
 * Context variables
-* Writing new Interceptors
+* [Writing new Interceptors](https://github.com/Jaguar-dart/jaguar/wiki/Interceptors)
 
 > TODO
 
