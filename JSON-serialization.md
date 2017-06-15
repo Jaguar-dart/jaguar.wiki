@@ -12,13 +12,11 @@ Decoding JSON from the request body and writing encoded JSON to the response are
 
 **Example:**  
 ```dart
-...
   Future<Response<String>> addBook(Context ctx) async {
     // Decode request body as JSON Map
     final Map<String, dynamic> json = await ctx.req.bodyAsJsonMap();
     ...
   }
-...
 ```
 
 ## Encoding json
