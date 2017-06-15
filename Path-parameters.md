@@ -77,3 +77,26 @@ All these methods take an optional `defaultValue` argument, which is returned if
     String id = ctx.pathParams.id;
   }
 ```
+
+## Glob path segment
+A star can be used to match all the following path segments.
+
+**Example:**
+```dart
+  @Get(path: '/v1/*')
+  Response<Uri> info(Context ctx) => new Response(Uri.parse('http://www.example.com/'));
+```
+
+Route handler in the above example will match any path beginning with `/v1/`.
+
+## Captured Glob variable
+Starred path variable can be used to match all the remaining path segments while also capturing the path segments it matches.
+
+**Example:**
+```dart
+  @Get(path: '/public/:path*')
+  Response<JaguarFile> info(Context ctx) =>
+      new Response<JaguarFile>(new JaguarFile('files/' + ctx.pathParams.path));
+```
+
+For example, in the case above, route will match any path beginning with `/public/`. The part of the path following `/public/` will be stored in the path parameter `path`. If the request URL is `/public/media/profile.png`, `path` path parameter will hold value `media/profile.png`.
