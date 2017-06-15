@@ -56,7 +56,7 @@
 
 ### 2.4.2 PostgreSQL
 
-* Establish connection using Interceptor
+* [Establish connection using Interceptor](https://github.com/Jaguar-dart/jaguar/wiki/PostgreSQL:-Establish-connection-using-Interceptor)
 * Establish connection manually
 * Insert a record
 * Get a record by Id
