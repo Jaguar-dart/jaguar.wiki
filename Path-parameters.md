@@ -100,3 +100,7 @@ Starred path variable can be used to match all the remaining path segments while
 ```
 
 For example, in the case above, route will match any path beginning with `/public/`. The part of the path following `/public/` will be stored in the path parameter `path`. If the request URL is `/public/media/profile.png`, `path` path parameter will hold value `media/profile.png`.
+
+# References
+
+* [Route paths and path variables in Jaguar.dart](https://medium.com/@tejainece/route-paths-and-path-variables-in-jaguar-dart-344525b94542)
