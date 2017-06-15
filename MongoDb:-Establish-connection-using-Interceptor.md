@@ -2,7 +2,6 @@
 
 * `mongo-dart` : MongoDB client for Dart.
 * `jaguar_mongo` : mongo interceptor for Jaguar.
-* `jaguar_serializer_mongo` :jaguar_serializer based serializer for mongo.
 
 # Establish connection
 
