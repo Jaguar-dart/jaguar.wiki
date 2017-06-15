@@ -20,8 +20,8 @@
 * Request object
 * Response object
 * Context object
-* Path parameters
-* Query parameters
+* [Path parameters](https://github.com/Jaguar-dart/jaguar/wiki/Path-parameters)
+* [Query parameters](https://github.com/Jaguar-dart/jaguar/wiki/Query-parameters)
 * Using Interceptors and Interceptor results
 * Context variables
 * [Writing new Interceptors](https://github.com/Jaguar-dart/jaguar/wiki/Interceptors)
