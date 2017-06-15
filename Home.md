@@ -38,6 +38,17 @@
 
 ## 2.3 Sessions, Authentication and Authorization
 
+* SessionManager
+* Authentication
+  * Basic authentication
+  * Username-password authentication
+  * Username-password JSON authentication
+* Authorization
+
+> TODO
+
+### 2.3.1 OAuth
+
 > TODO
 
 ## 2.4 Database
