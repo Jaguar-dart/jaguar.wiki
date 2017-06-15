@@ -8,7 +8,7 @@
 `jaguar_mongo` package provides `MongoDB` interceptor to establish a connection before the route handler and release the connection after the route handler. `MongoDB` interceptor accepts URL to mongo database.
 
 ```dart
-const String mongoUrl = 'mongo://...'; // MongoDb URL
+const String mongoUrl = 'mongodb://localhost:27017/myproject'; // MongoDb URL
 
 @Api(path: '/api/todos')
 @WrapOne(#mongo)
