@@ -8,7 +8,7 @@ Decoding JSON from the request body and writing encoded JSON to the response are
 2. `bodyAsJsonList`
     Deserializes request body into Dart List
 3. `bodyAsJson`
-    Deserializes request body into Dart Map
+    Deserializes request body into Dart built-in type depending on the body
 
 **Example:**  
 ```dart
