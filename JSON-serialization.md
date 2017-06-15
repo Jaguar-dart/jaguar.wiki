@@ -1,6 +1,6 @@
 Decoding JSON from the request body and writing encoded JSON to the response are some of the most common tasks involved in implementing REST api. It is for this reason, Jaguar has built-in support for JSON serialization. `Request` and `Response` classes provide methods to make JSON serialization easy to use.
 
-## Decoding JSON from request body
+## Decoding JSON from request body  
 
 `Request` object provides there methods to decode JSON body from the request:  
 1. `bodyAsJsonMap`
@@ -19,23 +19,15 @@ Decoding JSON from the request body and writing encoded JSON to the response are
   }
 ```
 
-## Encoding json
+## JSON encoded Response  
 
-Encoding json is also simple.
+The `Response` class has a `json` static method that takes a Dart built-in object and returns a `Response<String>` with mime type set to `application/json`. It uses `JSON.encode` internally to encode provided Dart built-in object to JSON string.
 
-The Response object has a `json` method that allow you to easily send json.
-
-This method take a parameter that must be a `List` or a `Map`.
-
-The method use `JSON.encode` under the hood so you can pass a `Map` or a `List` to the `Response.json` function.
-
-Here is an example :
+**Example:**  
 ```dart
-...
   Future<Response<String>> addBook(Context ctx) async {
     ...
     // myJson is Map or a List
     return Response.json(myJson);
   }
-...
 ```
