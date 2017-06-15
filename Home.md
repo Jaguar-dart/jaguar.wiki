@@ -46,16 +46,35 @@
 
 * [Establish connection using Interceptor](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection-using-Interceptor)
 * [Establish connection manually](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection-manually)
+* Insert a document
+* Get a document by Id
+* Get all documents
+* Update a document
+* Delete a document
 
 > TODO
 
 ### 2.4.2 PostgreSQL
 
+* Establish connection using Interceptor
+* Establish connection manually
+* Insert a record
+* Get a record by Id
+* Get all records
+* Update a record
+* Delete a record
+
 > TODO
 
 ### 2.4.3 MySQL
 
-> TODO
+* Establish connection using Interceptor
+* Establish connection manually
+* Insert a record
+* Get a record by Id
+* Get all records
+* Update a record
+* Delete a record
 
 ### 2.4.4 ORM
 
