@@ -32,8 +32,8 @@
 
 * [JSON serialization](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization)
 * [JSON serialization using jaguar_serializer](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization-using-jaguar_serializer)
-* [Parsing url encoded form body (application/x-www-form-urlencoded)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-url-encoded-form-body-(application-x-www-form-urlencoded))
-* [Parsing form-data body (multipart/form-data)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-form-data-body-(multipart-form-data))
+* [Parsing url encoded form body (application/x-www-form-urlencoded)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-url-encoded-form-body)
+* [Parsing form-data body (multipart/form-data)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-form-data-body)
 * [Uploading files](https://github.com/Jaguar-dart/jaguar/wiki/Uploading-files)
 
 ## 2.3 Sessions, Authentication and Authorization
