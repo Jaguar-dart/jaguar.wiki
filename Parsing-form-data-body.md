@@ -4,7 +4,7 @@
 ```dart
 @Post(path: '/book/')
 Future<Response<String>> updateBook(Context ctx) async {
-  Map<String, FormField> = await ctx.req.bodyAsFormData();
+  Map<String, FormField> body = await ctx.req.bodyAsFormData();
   ...
 }
 ```
@@ -24,8 +24,16 @@ Field has `Stream<String>` value
 ```dart
 @Post(path: '/book/')
 Future<Response<String>> updateBook(Context ctx) async {
-  Map<String, FormField> = await ctx.req.bodyAsFormData();
-  
+  Map<String, FormField> body = await ctx.req.bodyAsFormData();
+  if(body['file'] is! BinaryFormField) {
+    throw new Exception("Invalid data submitted!");
+  }
+  final BinaryFormField fileField = body['file'];
+  // Save the file
+  File file = new File('bin/data/' + fileField.filename);
+  IOSink sink = file.openWrite();
+  await sink.addStream(fileField.value);
+  await sink.close();
   ...
 }
 ```
