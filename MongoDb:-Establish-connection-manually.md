@@ -1,7 +1,6 @@
 ## Packages Used
 
 * `mongo-dart` : MongoDB client for Dart.
-* `jaguar_mongo` : mongo interceptor for Jaguar.
 
 # Establish connection
 
