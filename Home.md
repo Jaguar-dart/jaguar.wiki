@@ -28,9 +28,13 @@
 
 > TODO
 
-## 2.2 Serialization
+## 2.2 Serialization & parsing body
 
-> TODO
+* [JSON serialization](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization)
+* [JSON serialization using jaguar_serializer](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization-using-jaguar_serializer)
+* [Parsing url encoded form body (application/x-www-form-urlencoded)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-url-encoded-form-body-(application-x-www-form-urlencoded))
+* [Parsing form-data body (multipart/form-data)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-form-data-body-(multipart-form-data))
+* [Uploading files](https://github.com/Jaguar-dart/jaguar/wiki/Uploading-files)
 
 ## 2.3 Sessions, Authentication and Authorization
 
