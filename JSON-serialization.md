@@ -1,14 +1,14 @@
-## Decoding json
+Decoding JSON from the request body and writing encoded JSON to the response are some of the most common tasks involved in implementing REST api. It is for this reason, Jaguar has built-in support for JSON serialization. `Request` and `Response` classes provide methods to make JSON serialization easy to use.
 
-Decoding json is simple in jaguar.
+## Decoding JSON from request body
 
-In order to do that we have create some method on the `Request` object called `bodyAsJson`, `bodyAsJsonMap` and `bodyAsJsonList`.
-
-`bodyAsJson` return a `dynamic` object so it can be a `List` or a `Map`
-
-`bodyAsJsonMap` return a `Map`
-
-and `bodyAsJsonList` return a `List` 
+`Request` object provides there methods to decode JSON body from the request:  
+1. `bodyAsJsonMap`
+    Deserializes request body into Dart Map
+2. `bodyAsJsonList`
+    Deserializes request body into Dart List
+3. `bodyAsJson`
+    Deserializes request body into Dart Map
 
 Here is an example :
 ```dart
