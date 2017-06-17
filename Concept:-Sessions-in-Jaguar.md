@@ -12,7 +12,7 @@ Session data consists of key-value string pairs.
 The session data can either be stored in request cookies or headers itself. This is simpler to get going and doesn't need any backend database.
 
 ## Session data stored on the server
-Alternatively, session identifier can be stored on request cookies or headers, while the actual session data is stored in Dart Map or a database (ex: MongoDb, PostgreSQL, etc).
+Alternatively, session identifier can be stored on request cookies or headers, while the actual session data is stored in Dart Map or a database (ex: MongoDb, PostgreSQL, Reddis, etc).
 
 # SessionManager
 
