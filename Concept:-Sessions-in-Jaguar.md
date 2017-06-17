@@ -17,9 +17,8 @@ Alternatively, session identifier can be stored on request cookies or headers, w
 # SessionManager
 
 `SessionManager` is responsible for:
-
 1. Parsing session identifier & information from the HTTP request
 2. Writing session identifier & information to HTTP response
-3. Loading session data from session store
+3. Loading and storing session data from session store
 
 After the session is parsed (usually done through `SessionInterceptor`, authenticators, authorizers), the session information can be accessed using `getInValue` method for a given key.
