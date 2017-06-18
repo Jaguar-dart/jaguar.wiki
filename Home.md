@@ -2,23 +2,11 @@
 
 # 1 Getting started
 
-## 1.1 Installing Dart and Intellij IDE
+## 1.1 [Installing Dart and Intellij IDE](https://github.com/Jaguar-dart/jaguar/wiki/Install-Dart)
 
-Install [DartVM](https://www.dartlang.org/install) if you haven't already.
+## 1.2 [Getting started tutorial](https://github.com/Jaguar-dart/jaguar/wiki/Getting-Started)
 
-We recommend installing [IntelliJ IDE](https://www.jetbrains.com/idea/) with [Dart plugin for IntelliJ IDE](https://plugins.jetbrains.com/plugin/6351-dart). We believe IntelliJ is the best IDE available for Dart. It makes developing Jaguar.dart applications a breeze.
-
-Alternatively, [atom.io](https://atom.io/) with [dart plugin](https://atom.io/packages/dartlang) is also a good editor.
-
-## 1.2 Getting started tutorial
-
-> TODO
-
-## 1.3 Examples repository
-
-Jaguar has a rich set of boilerplate and examples in [Jaguar-Examples](https://github.com/Jaguar-examples) github organisation. Further, each jaguar project has several examples in `example/` and `test/` directories.
-
-[This page](https://github.com/Jaguar-dart/jaguar/wiki/Examples-and-boilerplates) provides a brief description about the available examples.
+## 1.3 [Examples repository](https://github.com/Jaguar-dart/jaguar/wiki/Examples-and-boilerplates)
 
 # 2 Basics
 
