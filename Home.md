@@ -12,7 +12,9 @@ You would need [DartVM](https://www.dartlang.org/install) and IntelliJ (Or an eq
 
 ## 1.3 Examples repository
 
-> TODO
+Jaguar has a rich set of boilerplate and examples in [Jaguar-Examples](https://github.com/Jaguar-examples) github organisation. Further, each jaguar project has several examples in `example/` and `test/` directories.
+
+[This page](https://github.com/Jaguar-dart/jaguar/wiki/Examples-and-boilerplates) provides a brief description about the available examples.
 
 # 2 Basics
 
