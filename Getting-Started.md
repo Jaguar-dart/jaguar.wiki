@@ -57,36 +57,36 @@ Run the client:
 
 The client prints the response it received from the server on the terminal. It must be something similar to this:
 
-> =========================
-> body:
-> 0.1
-> statusCode:
-> 200
-> headers:
-> x-frame-options: SAMEORIGIN
-> content-type: text/plain; charset=utf-8
-> x-xss-protection: 1; mode=block
-> x-content-type-options: nosniff
-> transfer-encoding: chunked
-> 
-> cookies:
-> []
-> =========================
-> =========================
-> body:
-> {"name":"jaguar","motto":"Speed. Simplicity. Extensiblity.","degree of awesomeness":"infinity!"}
-> statusCode:
-> 200
-> headers:
-> x-frame-options: SAMEORIGIN
-> content-type: application/json; charset=utf-8
-> x-xss-protection: 1; mode=block
-> x-content-type-options: nosniff
-> transfer-encoding: chunked
-> 
-> cookies:
-> []
-> =========================
+> =========================  
+> body:  
+> 0.1  
+> statusCode:  
+> 200  
+> headers:  
+> x-frame-options: SAMEORIGIN  
+> content-type: text/plain; charset=utf-8  
+> x-xss-protection: 1; mode=block  
+> x-content-type-options: nosniff  
+> transfer-encoding: chunked  
+>   
+> cookies:  
+> []  
+> =========================  
+> =========================  
+> body:  
+> {"name":"jaguar","motto":"Speed. Simplicity. Extensiblity.","degree of awesomeness":"infinity!"}  
+> statusCode:  
+> 200  
+> headers:  
+> x-frame-options: SAMEORIGIN  
+> content-type: application/json; charset=utf-8  
+> x-xss-protection: 1; mode=block  
+> x-content-type-options: nosniff  
+> transfer-encoding: chunked  
+>   
+> cookies:  
+> []  
+> =========================  
 
 # Where to go from here
 
