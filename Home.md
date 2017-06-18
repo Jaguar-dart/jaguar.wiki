@@ -4,13 +4,15 @@
 
 ## 1.1 Installing Dart and Intellij IDE
 
+You would need [DartVM](https://www.dartlang.org/install) and IntelliJ (Or an equivalent IDE) installed.
+
+## 1.2 Getting started tutorial
+
 > TODO
 
-## 1.2 Examples repository
+## 1.3 Examples repository
 
 > TODO
-
-## 1.3 Getting started tutorial
 
 # 2 Basics
 
