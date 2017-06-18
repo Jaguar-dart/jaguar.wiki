@@ -91,9 +91,9 @@ The client prints the response it received from the server on the terminal. It m
 # Where to go from here
 
 ## IDE
-We recommend installing IntelliJ IDE and Dart plugin for IntelliJ IDE. We believe IntelliJ is the best IDE available for Dart. It makes developing Jaguar.dart applications a breeze.
+We recommend installing [IntelliJ IDE](https://www.jetbrains.com/idea/) and [Dart plugin for IntelliJ IDE](https://plugins.jetbrains.com/plugin/6351-dart). We believe IntelliJ is the best IDE available for Dart. It makes developing Jaguar.dart applications a breeze.
 
-Alternatively, atom.io is also a good editor.
+Alternatively, [atom.io] with [dart plugin](https://atom.io/packages/dartlang) is also a good editor.
 
 ## Digging deeper into Jaguar.dart
 
