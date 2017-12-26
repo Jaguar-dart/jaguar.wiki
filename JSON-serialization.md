@@ -23,7 +23,7 @@ It is for this reason, Jaguar has built-in support for JSON serialization. [`Req
 
 # Write JSON Response  
 
-The [`Response`][Doc::Response] class has a `json` static method that takes a Dart built-in object and returns a `Response<String>` with mime type set to `application/json`. It uses `JSON.encode` internally to encode provided Dart built-in object to JSON string.
+The [`Response`][Doc::Response] class has a [`json`][Doc::Response::json] static method that takes a Dart built-in object and returns a `Response<String>` with mime type set to `application/json`. It uses `JSON.encode` internally to encode provided Dart built-in object to JSON string.
 
 ```dart
   server.post('/api/book', (Context ctx) async {
@@ -45,3 +45,4 @@ In the next article, we will learn how to use `jaguar_serializer` package to ser
 [Doc::Request::bodyAsJson]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request/bodyAsJson.html
 [Doc::Request::bodyAsJsonMap]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request/bodyAsJsonMap.html
 [Doc::Request::bodyAsJsonList]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request/bodyAsJsonList.html
+[Doc::Response::json]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Response/json.html
