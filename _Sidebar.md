@@ -12,7 +12,7 @@
 ### JSON serialization
 
 * [JSON serialization](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization)
-* [JSON serialization using jaguar_serializer](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization-using-jaguar_serializer)
+* [JSON PODO serialization](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization-using-jaguar_serializer)
 
 ### Forms
 
