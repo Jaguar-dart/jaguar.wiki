@@ -6,7 +6,7 @@ To achieve this, the prototype of route handler is of the form:
 typedef FutureOr<dynamic> RouteFunc(Context ctx);
 ```
 
-The [`Context`][Doc::Context] object provides context to a HTTP request. Among other things, it contains the `Request` object of the current HTTP request as member [`req`][].
+The [`Context`][Doc::Context] object provides context to a HTTP request. Among other things, it contains the `Request` object of the current HTTP request as member [`req`][Doc::Context::req].
 
 Note that the return type of the route handler is not `Response` but `dynamic`. This is because, in cases where the return value is not `Response`, Jaguar will automatically build a `Response` object from the returned value. 
 
@@ -26,3 +26,4 @@ main() async {
 [Doc::Request]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request-class.html
 [Doc::Response]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Response-class.html
 [Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
+[Doc::Context::Req]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/req.html
