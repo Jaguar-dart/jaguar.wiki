@@ -1,4 +1,4 @@
-Not only does Jaguar supports [sessions]() out-of-the-box, it also does the parsing and updating of the session data for you auto-magically.
+Not only does Jaguar supports sessions out-of-the-box, it also does the parsing and updating of the session data for you auto-magically.
 
 An object of type [`Session`][Doc::Session] holds session data for a particular request. This object for current request can be accessed through [`session`][Doc::Context::session] member of [`Context`][Doc::Context] object.
 
@@ -10,6 +10,34 @@ Getting the `Session` object of current request:
     // ...
   });
 ```
+
+# Accessing session value
+
+[`Session`][Doc::Session] object provides the subscript operator to access session values by key.
+
+```dart
+  server.get('/api/add/:item', (ctx) async {
+    final Session session = await ctx.session;
+    final String oldItem = session['item']; // Get session value for key 'item'
+    // ...
+  });
+```
+
+# Updating session value
+
+[`Session`][Doc::Session] object provides the subscript operator, [`add`][Doc::Session::add] and [`addAll`][Doc::Session::addAll] method to set/add new data to the session.
+
+```dart
+server.get('/api/set/:item', (ctx) async {
+  final Session session = await ctx.session;
+  session['item'] = ctx.pathParams.item;
+  // ...
+});
+```
+
+[`remove`][Doc::Session::remove] methods remove a specific session key, while [`clear`][Doc::Session::clear] methods clears all data in the session.
+
+# Example
 
 ```dart
 main() async {
@@ -55,6 +83,10 @@ main() async {
 > TODO
 
 [Doc::Session]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Session-class.html
+[Doc::Session::add]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Session/add.html
+[Doc::Session::addAll]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Session/addAll.html
+[Doc::Session::remove]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Session/remove.html
+[Doc::Session::clear]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Session/clear.html
 [Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
 [Doc::Context::session]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/session.html
 
