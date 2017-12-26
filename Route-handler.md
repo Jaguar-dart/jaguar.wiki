@@ -8,9 +8,9 @@ typedef FutureOr<dynamic> RouteFunc(Context ctx);
 
 The [`Context`][Doc::Context] encapsulates the entire context of a HTTP request. Among other things, it contains the `Request` object of the current HTTP request as member [`req`][Doc::Context::req].
 
-Note that the return type of the route handler is not `Response` but `dynamic`. This is because, in cases where the return value is not `Response`, Jaguar will automatically build a `Response` object from the returned value. 
+Note that the return type of the route handler is not `dynamic` as opposed to the expected [`Response`][Doc::Response]. This is because, in cases where the return value is not [`Response`][Doc::Response], Jaguar will automatically build a `Response` object from the returned value. 
 
-Here is an example of adding a simple route handler function to Jaguar server:
+Here is an example of adding a simple route handler function to Jaguar server at route path `/hello`:
 
 ```dart
 import 'package:jaguar/jaguar.dart';
