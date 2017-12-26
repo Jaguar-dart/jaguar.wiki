@@ -23,9 +23,9 @@ main() async {
 This enables adding custom session back-ends by implementing `SessionManager` interface. A few such interfaces already exists to make developer's life easier:
 
 1. [Cookie sessions][Doc::CookieSessionManager]
-2. [JWT sessions stored on Cookie]()
-3. [JWT sessions stored on authorization header]()
-4. [MongoDB as session store]()
+2. [JWT sessions stored on Cookie](https://www.dartdocs.org/documentation/jaguar_session_jwt/latest/jaguar_session/JwtCookieSession-class.html)
+3. [JWT sessions stored on authorization header](https://www.dartdocs.org/documentation/jaguar_session_jwt/latest/jaguar_session/JwtHeaderSession-class.html)
+4. [MongoDB as session store](https://www.dartdocs.org/documentation/jaguar_session_mongo/latest/jaguar_session_mongo/MgoCookieSession-class.html)
 
 In this article, we will explore only `CookieSessionManager`. The remaining `SessionManagers` shall be discussed in upcoming articles.
 
