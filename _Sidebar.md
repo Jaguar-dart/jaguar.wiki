@@ -40,7 +40,7 @@
 
 ### Database
 
-### 2.4.1 MongoDb
+### MongoDb
 
 * [Establish connection using Interceptor](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection-using-Interceptor)
 * [Establish connection manually](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection-manually)
@@ -50,9 +50,7 @@
 * Update a document
 * Delete a document
 
-> TODO
-
-### 2.4.2 PostgreSQL
+### PostgreSQL
 
 * [Establish connection using Interceptor](https://github.com/Jaguar-dart/jaguar/wiki/PostgreSQL:-Establish-connection-using-Interceptor)
 * [Establish connection manually](https://github.com/Jaguar-dart/jaguar/wiki/PostgreSQL:-Establish-connection-manually)
@@ -62,9 +60,7 @@
 * Update a record
 * Delete a record
 
-> TODO
-
-### 2.4.3 MySQL
+### MySQL
 
 * Establish connection using Interceptor
 * Establish connection manually
@@ -74,11 +70,11 @@
 * Update a record
 * Delete a record
 
-### 2.4.4 ORM
+### ORM
 
 > TODO
 
-Documentation
+### API Documentation
 
 * [Request object](https://github.com/Jaguar-dart/jaguar/wiki/Request-object)  
 * [Response object](https://github.com/Jaguar-dart/jaguar/wiki/Response-object)  
