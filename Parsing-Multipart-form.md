@@ -9,18 +9,16 @@ Future<Response<String>> updateBook(Context ctx) async {
 
 ## Form fields
 
-`bodyAsFormData` can decode form-data fields in 3 ways:
+[`bodyAsFormData`][Doc::Request::bodyAsFormData] can decode 3 types of form-data fields:
 
-1. `StringFormField` 
+1. [`StringFormField`][Doc::StringFormField]  
 Field has `String` value
-2. `BinaryFileFormField` 
+2. [`BinaryFileFormField`][Doc::BinaryFileFormField]  
 Field has `Stream<List<int>>` value
-3. `TextFileFormField`
+3. [`TextFileFormField`][Doc::TextFileFormField]  
 Field has `Stream<String>` value
 
-**Example:**
 ```dart
-@Post(path: '/upload/')
 Future<Response<String>> upload(Context ctx) async {
   Map<String, FormField> body = await ctx.req.bodyAsFormData();
   if(body['file'] is! BinaryFormField) {
@@ -38,3 +36,6 @@ Future<Response<String>> upload(Context ctx) async {
 
 [Doc::Request]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request-class.html
 [Doc::Request::bodyAsFormData]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request/bodyAsFormData.html
+[Doc::StringFormField]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/StringFormField-class.html
+[Doc::BinaryFileFormField]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/BinaryFileFormField-class.html
+[Doc::TextFileFormField]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/TextFileFormField-class.html
