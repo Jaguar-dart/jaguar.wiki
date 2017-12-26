@@ -48,6 +48,10 @@ Class [`QueryParams`][Doc::QueryParams] also supports accessing of query paramet
   });
 ```
 
+# What's next?
+
+In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Serving-static-files), we will learn how to serve static files using Jaguar.
+
 [Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
 [Doc::Context::queryParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/queryParams.html
 [Doc::QueryParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/QueryParams-class.html
