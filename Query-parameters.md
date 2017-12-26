@@ -1,16 +1,14 @@
 ## Introduction
 
-Query parameters are sent as name-value pairs as part of the URL following the `?`.
+Query parameters are name-value pairs sent as part of the request URL following `?` character.
 
 **Example:**
 
-POST example.com/todo/1234?**name=jaguar&message=hello&at=5**
+> POST example.com/todo/1234?**name=jaguar&message=hello&at=5**
 
 Query parameters are often used to send post/put data of the request. For example, HTML forms with simple inputs are usually encoded as query parameters. 
 
 Query parameters are also used to send extra parameters for the request.
-
-Check the *Query parameters* section below for more information about how to obtain Query parameters using Jaguar.
 
 ## Accessing Query parameters
 
