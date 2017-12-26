@@ -1,11 +1,19 @@
-Jaguar has built-in support to parse HTTP requests with content type `application/x-www-form-urlencoded`. `bodyAsUrlEncodedForm` method on `Request` object parses the body and returns URL encoded form as `Map<String, String>`.
+Jaguar has built-in support to parse HTTP requests with content type `application/x-www-form-urlencoded`. [`bodyAsUrlEncodedForm`][Doc::Request::bodyAsUrlEncodedForm] method on [`Request`][Doc::Request] object parses the body and returns the form as `Map<String, String>`.
 
-**Example:**
 ```dart
-@Post(path: '/book/')
-Future<Response<String>> updateBook(Context ctx) async {
-  Map<String, String> body = await ctx.req.bodyAsUrlEncodedForm();
-  String name = body['name'];
-  ...
-}
+  server.post('/api/contact/add', (ctx) async {
+      final Map<String, String> map = await ctx.req.bodyAsUrlEncodedForm(); // The magic!
+      // TODO ...
+    });
 ```
+
+# Example project
+
+> TODO
+
+# What's next?
+
+In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-Multipart-form), learn how to decode Multipart forms using Jaguar.
+
+[Doc::Request]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request-class.html
+[Doc::Request::bodyAsUrlEncodedForm]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request/bodyAsUrlEncodedForm.html
