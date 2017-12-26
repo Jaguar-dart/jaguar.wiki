@@ -1,6 +1,6 @@
-[Get started](https://github.com/Jaguar-dart/jaguar/wiki/Getting-Started)  
-[Example projects](https://github.com/Jaguar-examples)  
-[Documentation](https://www.dartdocs.org/documentation/jaguar/latest/index.html)
+* [Get started](https://github.com/Jaguar-dart/jaguar/wiki/Getting-Started)  
+* [Example projects](https://github.com/Jaguar-examples)  
+* [Documentation](https://www.dartdocs.org/documentation/jaguar/latest/index.html)
 
 ### Basics
 
