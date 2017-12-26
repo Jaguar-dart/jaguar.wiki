@@ -23,7 +23,9 @@
 
 ### Sessions
 
+* [Sessions](https://github.com/Jaguar-dart/jaguar/wiki/Sessions)
 * SessionManager
+* JWT Sessions
 
 ### Authentication
 
