@@ -4,7 +4,7 @@
 2. Loading the session from back-end (if there exists one)
 3. Writing back the updated session data at the end of the request chain
 
-The `SessionManager` for a `Jaguar` server can be initialized during the construction of `Jaguar` object using [`sessionManager`][Doc::Jaguar::sessionManager] named parameter. By default, [`CookieSessionManager`][Doc::CookieSessionManager] is used.
+The `SessionManager` of a `Jaguar` server can be initialized during the construction of `Jaguar` object using [`sessionManager`][Doc::Jaguar::sessionManager] named parameter. By default, [`CookieSessionManager`][Doc::CookieSessionManager] is used.
 
 ```dart
 import 'package:jaguar_session_jwt/jaguar_session_jwt.dart';
