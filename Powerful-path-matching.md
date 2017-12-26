@@ -1,1 +1,37 @@
-> TODO
+Besides vanilla *exact* path matching we saw in [an earlier article](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler), Jaguar also supports advanced techniques to invoke route handlers based on regular expression matching and globs. We will explore these techniques in this article.
+
+# Variable path segment
+
+Starting a path segment with character `:` informs Jaguar that this segment should match any value. 
+
+```dart
+  server.get('/api/user/:/setting', (ctx) => 'Invoked path ${ctx.uri.path}!');
+```
+
+For example, the route handler above will be invoked for the following request paths:
+
+* `/api/user/1/setting`
+* `/api/user/123/setting`
+* `/api/user/abc/setting`
+
+# Regex path segments
+
+Variable path segments can be further extended to match based on Regex patterns. To achieve this, we must, 
+ 
+1. Provide a name for the variable path segment  
+2. Associate a Regex pattern to it  
+
+```dart
+  server.get('/api/user/:id/setting',
+      (ctx) => 'Settings requested for user ${ctx.pathParams.id}!',
+      pathRegEx: {'id': r'^[0-9]{1,3}$'});
+```
+
+The route handler above will be invoked for the following request paths:
+
+* `/api/user/1/setting`
+* `/api/user/123/setting`
+
+And not for the following request paths:
+
+* `/api/user/abc/setting`
