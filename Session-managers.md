@@ -1,4 +1,4 @@
-[`SessionManager`][Doc::SessionManager] are responsible for parsing, loading and saving the session data into the session store. An instance of [`Jaguar`][Doc::Jaguar] server has exactly one global instance of `SessionManager`. This instance is responsible for:
+[`SessionManager`][Doc::SessionManager] is responsible for parsing, loading and saving the session data into the session store. An instance of [`Jaguar`][Doc::Jaguar] server has exactly one global instance of `SessionManager`. This instance is responsible for:
 
 1. Parsing the session from the request
 2. Loading the session from back-end (if there exists one)
