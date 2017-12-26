@@ -17,8 +17,8 @@
 
 ### Forms
 
-* [Parsing url encoded form body (application/x-www-form-urlencoded)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-url-encoded-form-body)
-* [Parsing form-data body (multipart/form-data)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-form-data-body)
+* [Form](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-url-encoded-form-body)
+* [Multipart form](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-form-data-body)
 * [Uploading files](https://github.com/Jaguar-dart/jaguar/wiki/Uploading-files)
 
 ### Sessions
