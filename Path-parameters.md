@@ -16,7 +16,7 @@ Starting a path segment with character `:` informs Jaguar that this segment is a
 
 The `:index` variable above will match anything except a slash. For example, `/api/quote/123` and `/api/quote/abc` would both be matched by the route above.
 
-All the path variables can be accessed using `pathParams` member of `Context` instance. `pathParams` is an instance of `PathParams`.
+All the path variables can be accessed using [`pathParams`][Doc::Context::pathParams] member of [`Context`][Doc::Context] instance. `pathParams` is an instance of class [`PathParams`][[Doc::PathParams]].
 
 ```dart
 main(List<String> args) async {
@@ -111,3 +111,7 @@ For example, the route handler will match any path beginning with `/api/1/`. The
 # References
 
 * [Route paths and path variables in Jaguar.dart](https://medium.com/@tejainece/route-paths-and-path-variables-in-jaguar-dart-344525b94542)
+
+[Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
+[Doc::Context::pathParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/pathParams.html
+[Doc::PathParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/PathParams-class.html
