@@ -80,7 +80,9 @@ main() async {
 
 # What's next?
 
-> TODO
+In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Session-managers), we will explore the session management infrastructure of Jaguar.
+
+Alternatively, readers can jump ahead to Authentication article.
 
 [Doc::Session]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Session-class.html
 [Doc::Session::add]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Session/add.html
