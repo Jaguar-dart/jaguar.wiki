@@ -9,7 +9,7 @@ Jaguar has built-in support to parse HTTP requests with content type `applicatio
 
 # Example projects
 
-1. [form_data](https://github.com/jaguar-examples/form_example)
+1. [form_data](https://github.com/jaguar-examples/form_example)  
 Example showcasing usage of x-www-form-urlencoded in Jaguar.
 
 # What's next?
