@@ -1,9 +1,16 @@
-Session provides a way to persist and store data about a particular set of requests and share that data across those requests. Typical use cases are:
+[`SessionManager`][Doc::SessionManager] are responsible for parsing, loading and saving the session data into the session store. An instance of [`Jaguar`][Doc::Jaguar] server one global instance of `SessionManager`. This can be initialized during the construction of `Jaguar` object using [`sessionManager`][Doc::Jaguar::sessionManager] named parameter.
 
-1. Store information about user logged-in to the application  
-2. Store items added to shopping cart in retail application  
+```dart
+import 'package:jaguar_session_jwt/jaguar_session_jwt.dart';
 
-Session data consists of key-value string pairs.
+main() async {
+  final jaguar = new Jaguar(sessionManager: new JwtCookieSession(jwtConfig));
+  jaguar.addApiReflected(new LibraryApi());
+  await jaguar.serve();
+}
+```
+
+[Doc::Jaguar::sessionManager]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Jaguar/sessionManager.html
 
 # Session storage
 
