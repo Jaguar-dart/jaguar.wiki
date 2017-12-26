@@ -5,6 +5,7 @@
 ### Basics
 
 * [Route handler](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler)  
+* [Path matching](https://github.com/Jaguar-dart/jaguar/wiki/Powerful-path-matching)  
 * [Path parameters](https://github.com/Jaguar-dart/jaguar/wiki/Path-parameters)  
 * [Query parameters](https://github.com/Jaguar-dart/jaguar/wiki/Query-parameters)  
 * [Serving static files](https://github.com/Jaguar-dart/jaguar/wiki/Serving-static-files)  
