@@ -1,24 +1,17 @@
-[Get started](https://github.com/Jaguar-dart/jaguar/wiki/Getting-Started)
-[Example projects](https://github.com/Jaguar-examples)
+[Get started](https://github.com/Jaguar-dart/jaguar/wiki/Getting-Started)  
+[Example projects](https://github.com/Jaguar-examples)  
 
-## Basics
+### Basics
 
-## 2.1 Routing
+* [Route handler](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler)  
+* [Request object](https://github.com/Jaguar-dart/jaguar/wiki/Request-object)  
+* [Response object](https://github.com/Jaguar-dart/jaguar/wiki/Response-object)  
+* [Context object](https://github.com/Jaguar-dart/jaguar/wiki/Context-object)  
+* [Path parameters](https://github.com/Jaguar-dart/jaguar/wiki/Path-parameters)  
+* [Query parameters](https://github.com/Jaguar-dart/jaguar/wiki/Query-parameters)  
+* [Serving static files](https://github.com/Jaguar-dart/jaguar/wiki/Serving-static-files)  
 
-* [Route handler](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler)
-* [Request object](https://github.com/Jaguar-dart/jaguar/wiki/Request-object)
-* Response object
-* Context object
-* [Path parameters](https://github.com/Jaguar-dart/jaguar/wiki/Path-parameters)
-* [Query parameters](https://github.com/Jaguar-dart/jaguar/wiki/Query-parameters)
-* [Serving static files](https://github.com/Jaguar-dart/jaguar/wiki/Serving-static-files)
-* Using Interceptors and Interceptor results
-* Context variables
-* [Writing new Interceptors](https://github.com/Jaguar-dart/jaguar/wiki/Interceptors)
-
-> TODO
-
-## 2.2 Serialization & parsing body
+Serialization & parsing body
 
 * [JSON serialization](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization)
 * [JSON serialization using jaguar_serializer](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization-using-jaguar_serializer)
@@ -26,7 +19,7 @@
 * [Parsing form-data body (multipart/form-data)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-form-data-body)
 * [Uploading files](https://github.com/Jaguar-dart/jaguar/wiki/Uploading-files)
 
-## 2.3 Sessions, Authentication and Authorization
+Sessions, Authentication and Authorization
 
 * SessionManager
 * Authentication
@@ -37,11 +30,11 @@
 
 > TODO
 
-### 2.3.1 OAuth
+OAuth
 
 > TODO
 
-## 2.4 Database
+### Database
 
 ### 2.4.1 MongoDb
 
