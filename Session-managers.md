@@ -33,6 +33,10 @@ In this article, we will explore only `CookieSessionManager`. The remaining `Ses
 
 `CookieSessionManager` is the default session manager used by Jaguar. It is a stateless session manager since it stores all the data on a cookie. 
 
+`expiry` named argument configures duration after which the session expires. `cookieName` named argument configures cookie on which the session data is stored.
+
+## Security
+
 It provides option to sign and verify session data for security against tampering of session data by the client. This can be configured using `hmacKey` named argument during construction.
 
 ```dart
@@ -42,7 +46,7 @@ It provides option to sign and verify session data for security against tamperin
   await jaguar.serve();
 ```
 
-`expiry` named argument configures duration after which the session expires. `cookieName` named argument configures cookie on which the session data is stored.
+
 
 # What's next?
 
