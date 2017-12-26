@@ -18,6 +18,8 @@ Field has `Stream<List<int>>` [`value`][Doc::BinaryFileFormField::value]
 3. [`TextFileFormField`][Doc::TextFileFormField]  
 Field has `Stream<String>` [`value`][Doc::TextFileFormField::value]
 
+# BinaryFileFormField example
+
 ```dart
 Future<Response<String>> upload(Context ctx) async {
   Map<String, FormField> body = await ctx.req.bodyAsFormData();
@@ -33,6 +35,15 @@ Future<Response<String>> upload(Context ctx) async {
   ...
 }
 ```
+
+# Example projects
+
+1. [Upload files](https://github.com/jaguar-examples/upload_file)
+Example showing how to leverage `bodyAsFormData` and `BinaryFormField` to upload files to the server.
+
+# What's next?
+
+In the [next article](), we will learn about Sessions and managing sessions in Jaguar.
 
 [Doc::Request]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request-class.html
 [Doc::Request::bodyAsFormData]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request/bodyAsFormData.html
