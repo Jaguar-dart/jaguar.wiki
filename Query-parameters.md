@@ -1,66 +1,52 @@
-## Introduction
-
 Query parameters are name-value pairs sent as part of the request URL following `?` character.
 
 **Example:**
 
 > POST example.com/todo/1234?**name=jaguar&message=hello&at=5**
 
-Query parameters are often used to send post/put data of the request. For example, HTML forms with simple inputs are usually encoded as query parameters. 
+Query parameters are often used to send post/put data of the request. For example, HTML forms with simple inputs are usually encoded as query parameters. Query parameters are also used to send extra parameters of the request.
 
-Query parameters are also used to send extra parameters for the request.
+# Accessing Query parameters
 
-## Accessing Query parameters
+[`queryParams`][Doc::Context::queryParams] method on [`Context`][Doc::Context] object shall be used to obtain a query parameter by name.
 
-`queryParams` method on `Context` object shall be used to obtain value of the query parameter by name.
-
-**Example:**
 ```dart
-  @Get(path: '/books')
-  Future<Response<String>> getBooks(Context ctx) async {
-    // get the queryParams from
-    String from = ctx.queryParams.get('from');
-  }
+  server.get('/api/quote', (ctx) {
+    final int index = int.parse(ctx.queryParams['index']);
+    return quotes[index + 1];
+  });
 ```
 
-## DynamicDottableMap
+# DynamicDottableMap
 `queryParams` is of type `QueryParams`, which is extended from `DynamicDottableMap`. This offers some nice features like:
-1. Type conversion  
-2. Query parameters as properties  
+1. Type casting  
+2. Accessing Query parameters as properties  
 
-### Type conversion
-`DynamicDottableMap` provides convenience methods to convert query parameter value to built-in type.
+## Type casting
 
-* `get`  
-Returns query parameter as `String`
-* `getInt`
-Converts and returns query parameter as `int`
-* `getDouble`
-Converts and returns query parameter as `double`
-* `getNum`
-Converts and returns query parameter as `num`
-* `getBool`
-Converts and returns query parameter as `bool`
+Query parameters can be converted to one of the supported target types (`int`, `num`, `double` and `bool`) using one of the `get*` methods.
 
-All these methods take an optional `defaultValue` argument, which is returned if the conversion of the query parameter fails.  
-
-**Example:**
 ```dart
-  @Get(path: '/books')
-  Future<Response<String>> getBooks(Context ctx) async {
-    // get the queryParams from
-    int from = ctx.queryParams.getInt('from', 0);
-  }
+  server.get('/api/quote', (ctx) {
+    final int index = ctx.queryParams.getInt('index', 1);
+    return quotes[index + 1];
+  });
 ```
 
-### Query parameters as properties
-`DynamicDottableMap` allows accessing query parameter values like they are properties on the `queryParams` object.
+Query parameter `index` is converted to `int` using `int.parse` function.
 
-**Example:**
+All these methods take an optional `defaultValue` argument, which is returned if the conversion fails.  
+
+## Accessing Query parameters as properties
+Class [`QueryParams`][Doc::QueryParams] also supports accessing of query parameters as properties using *dot* notation.
+
 ```dart
-  @Put(path: '/book/:id')
-  Future<Response<String>> updateBook(Context ctx) async {
-    // get the query parameter as property
-    String from = ctx.queryParams.from;
-  }
+  server.get('/api/quote', (ctx) {
+    final int index = int.parse(ctx.queryParams.index]);
+    return quotes[index + 1];
+  });
 ```
+
+[Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
+[Doc::Context::queryParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/queryParams.html
+[Doc::PathParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/PathParams-class.html
