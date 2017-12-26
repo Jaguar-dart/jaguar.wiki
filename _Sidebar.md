@@ -1,10 +1,7 @@
-# 1 Getting started
+[Get started](https://github.com/Jaguar-dart/jaguar/wiki/Getting-Started)
+[Example projects](https://github.com/Jaguar-examples)
 
-1. [Installing Dart and Intellij IDE](https://github.com/Jaguar-dart/jaguar/wiki/Install-Dart)
-2. [Getting started tutorial](https://github.com/Jaguar-dart/jaguar/wiki/Getting-Started)
-3. [Examples repository](https://github.com/Jaguar-dart/jaguar/wiki/Examples-and-boilerplates)
-
-# 2 Basics
+## Basics
 
 ## 2.1 Routing
 
