@@ -19,13 +19,18 @@ For example, the route handler above will be invoked for the following request p
 Variable path segments can be further extended to match based on Regex patterns. To achieve this, we must, 
  
 1. Provide a name for the variable path segment  
-2. Associate a Regex pattern to it  
+2. Associate a Regex pattern to it using `pathRegEx` parameter  
 
 ```dart
   server.get('/api/user/:id/setting',
       (ctx) => 'Settings requested for user ${ctx.pathParams.id}!',
       pathRegEx: {'id': r'^[0-9]{1,3}$'});
 ```
+
+Observe how:
+
+1. The path segment is given the name `id` in /api/user/**:id**/setting  
+2. The Regex pattern `'^[0-9]{1,3}$'` is associated to path variable `id`
 
 The route handler above will be invoked for the following request paths:
 
