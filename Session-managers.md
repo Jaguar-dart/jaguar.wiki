@@ -22,7 +22,7 @@ main() async {
 
 This enables adding custom session back-ends by implementing `SessionManager` interface. A few such interfaces already exists to make developer's life easier:
 
-1. [Cookie sessions]()
+1. [Cookie sessions][Doc::CookieSessionManager]
 2. [JWT sessions stored on Cookie]()
 3. [JWT sessions stored on authorization header]()
 4. [MongoDB as session store]()
