@@ -40,3 +40,11 @@ The route handler above will be invoked for the following request paths:
 And not for the following request paths:
 
 * `/api/user/abc/setting`
+
+# Glob matching
+
+The glob path segment (`*`) can be used as the last path segment to match all the following path segments.
+
+```dart
+server.get('/api/v1/*', (_) => 'v1 API deprecated!');
+```
