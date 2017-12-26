@@ -1,3 +1,59 @@
+Not only does Jaguar supports [sessions] out-of-the-box, it also does the parsing and updating of the session data for you auto-magically.
+
+An object of type [`Session`][Doc::Session] holds session data for a particular request. This object for current request can be accessed through [`session`][Doc::Context::session] member of [`Context`][Doc::Context] object.
+
+Getting the `Session` object of current request:
+
+```dart
+  server.get('/api/add/:item', (ctx) async {
+    final Session session = await ctx.session;
+    // ...
+  });
+```
+
+```dart
+main() async {
+  final server = new Jaguar();
+  server.get('/api/add/:item', (ctx) async {
+    final Session session = await ctx.req.session;
+    final String newItem = ctx.pathParams.item;
+
+    final List<String> items = (session['items'] ?? '').split(',');
+
+    // Add item to shopping cart stored on session
+    if (!items.contains(newItem)) {
+      items.add(newItem);
+      session['items'] = items.join(',');
+    }
+
+    return Response.redirect('/');
+  });
+  server.get('/api/remove/:item', (ctx) async {
+    final Session session = await ctx.req.session;
+    final String newItem = ctx.pathParams.item;
+
+    final List<String> items = (session['items'] ?? '').split(',');
+
+    // Remove item from shopping cart stored on session
+    if (items.contains(newItem)) {
+      items.remove(newItem);
+      session['items'] = items.join(',');
+    }
+
+    return Response.redirect('/');
+  });
+  await server.serve();
+}
+```
+
+# Example projects
+
+1. [Simple example using vanilla Sessions](https://github.com/jaguar-examples/session_vanilla)
+
+# What's next?
+
+> TODO
+
 Session provides a way to persist and store data about a particular set of requests and share that data across those requests. Typical use cases are:
 
 1. Store information about user logged-in to the application  
