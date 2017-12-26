@@ -12,11 +12,11 @@ Future<Response<String>> updateBook(Context ctx) async {
 [`bodyAsFormData`][Doc::Request::bodyAsFormData] can decode 3 types of form-data fields:
 
 1. [`StringFormField`][Doc::StringFormField]  
-Field has `String` value
+Field has `String` [`value`][Doc::StringFormField::value]
 2. [`BinaryFileFormField`][Doc::BinaryFileFormField]  
-Field has `Stream<List<int>>` value
+Field has `Stream<List<int>>` [`value`][Doc::BinaryFileFormField::value]
 3. [`TextFileFormField`][Doc::TextFileFormField]  
-Field has `Stream<String>` value
+Field has `Stream<String>` [`value`][Doc::TextFileFormField::value]
 
 ```dart
 Future<Response<String>> upload(Context ctx) async {
@@ -39,3 +39,6 @@ Future<Response<String>> upload(Context ctx) async {
 [Doc::StringFormField]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/StringFormField-class.html
 [Doc::BinaryFileFormField]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/BinaryFileFormField-class.html
 [Doc::TextFileFormField]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/TextFileFormField-class.html
+[Doc::StringFormField::value]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/StringFormField/value.html
+[Doc::BinaryFileFormField::value]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/BinaryFileFormField/value.html
+[Doc::TextFileFormField::value]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/TextFileFormField/value.html
