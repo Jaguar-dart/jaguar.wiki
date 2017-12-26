@@ -10,7 +10,7 @@
 
 ## 2.1 Routing
 
-* [Route handlers](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler)
+* [Route handler](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler)
 * Request object
 * Response object
 * Context object
