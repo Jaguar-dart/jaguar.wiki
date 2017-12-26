@@ -18,7 +18,8 @@ Query parameters are often used to send post/put data of the request. For exampl
 ```
 
 # DynamicDottableMap
-`queryParams` is of type `QueryParams`, which is extended from `DynamicDottableMap`. This offers some nice features like:
+`queryParams` is of type [`QueryParams`][Doc::QueryParams], which is extended from [`DynamicDottableMap`][Doc::DynamicDottableMap]. This offers some nice features like:
+
 1. Type casting  
 2. Accessing Query parameters as properties  
 
@@ -50,3 +51,4 @@ Class [`QueryParams`][Doc::QueryParams] also supports accessing of query paramet
 [Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
 [Doc::Context::queryParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/queryParams.html
 [Doc::QueryParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/QueryParams-class.html
+[Doc::DynamicDottableMap]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/DynamicDottableMap-class.html
