@@ -1,4 +1,4 @@
-Not only does Jaguar supports [sessions] out-of-the-box, it also does the parsing and updating of the session data for you auto-magically.
+Not only does Jaguar supports [sessions]() out-of-the-box, it also does the parsing and updating of the session data for you auto-magically.
 
 An object of type [`Session`][Doc::Session] holds session data for a particular request. This object for current request can be accessed through [`session`][Doc::Context::session] member of [`Context`][Doc::Context] object.
 
@@ -53,6 +53,10 @@ main() async {
 # What's next?
 
 > TODO
+
+[Doc::Session]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Session-class.html
+[Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
+[Doc::Context::session]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/session.html
 
 Session provides a way to persist and store data about a particular set of requests and share that data across those requests. Typical use cases are:
 
