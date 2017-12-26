@@ -53,69 +53,60 @@ main(List<String> args) async {
 
 Given the request URL `/api/addition/15/10`, variables `:a` and `:b` shall match `15` and `10` respectively.
 
-## DynamicDottableMap
-`pathParams` is of type `PathParams`, which is extended from `DynamicDottableMap`. This offers some nice features like:
-1. Type conversion  
-2. Path parameters as properties  
+# Type casting
 
-### Type conversion
-`DynamicDottableMap` provides convenience methods to convert path parameter value to built-in type.
+Path variables can be converted to one of the supported target types (`int`, `num`, `double` and `bool`) using one of the `get*` methods.
 
-* `get`  
-Returns path parameter as `String`
-* `getInt`
-Converts and returns path parameter as `int`
-* `getDouble`
-Converts and returns path parameter as `double`
-* `getNum`
-Converts and returns path parameter as `num`
-* `getBool`
-Converts and returns path parameter as `bool`
-
-All these methods take an optional `defaultValue` argument, which is returned if the conversion of the path parameter fails.
-
-**Example:**
 ```dart
-  @Put(path: '/book/:id')
-  Future<Response<String>> updateBook(Context ctx) async {
-    // get the path parameter by name
-    int id = ctx.pathParams.getInt('id', 0);
-  }
+main(List<String> args) async {
+  final quotes = <String>[
+    'But man is not made for defeat. A man can be destroyed but not defeated.',
+    'When you reach the end of your rope, tie a knot in it and hang on.',
+    'Learning never exhausts the mind.',
+  ];
 
-### Path parameters as properties
-`DynamicDottableMap` allows accessing path parameter values like they are properties on the `pathParams` object.
-
-**Example:**
-```dart
-  @Put(path: '/book/:id')
-  Future<Response<String>> updateBook(Context ctx) async {
-    // get the path parameter as property
-    String id = ctx.pathParams.id;
-  }
+  final server = new Jaguar();
+  server.get('/api/quote/:index', (ctx) {
+    final int index = ctx.pathParams.getInt('index', 1);
+    return quotes[index + 1];
+  });
+  await server.serve();
+}
 ```
 
-## Glob path segment
+Path variable `index` is converted to `int` using `int.parse` function.
+
+All these methods take an optional `defaultValue` argument, which is returned if the casting fails.
+
+# Glob path segment
 A star can be used to match all the following path segments.
 
-**Example:**
 ```dart
-  @Get(path: '/v1/*')
-  Response<Uri> info(Context ctx) => new Response(Uri.parse('http://www.example.com/'));
+main(List<String> args) async {
+  final server = new Jaguar();
+  server.get('/api/1/*', (_) => new Response('Deprecated!', statusCode: 500));
+  await server.serve();
+}
 ```
 
-Route handler in the above example will match any path beginning with `/v1/`.
+The route handler will match any path that begins with `/api/1/`.
 
-## Captured Glob variable
+# Captured Glob variable
 Starred path variable can be used to match all the remaining path segments while also capturing the path segments it matches.
 
 **Example:**
 ```dart
-  @Get(path: '/public/:path*')
-  Response<JaguarFile> info(Context ctx) =>
-      new Response<JaguarFile>(new JaguarFile('files/' + ctx.pathParams.path));
+main(List<String> args) async {
+  final server = new Jaguar();
+  server.get(
+      '/api/1/:path*',
+      (ctx) => new Response('Deprecated! Use /api/2/${ctx.pathParams['path']}',
+          statusCode: 500));
+  await server.serve();
+}
 ```
 
-For example, in the case above, route will match any path beginning with `/public/`. The part of the path following `/public/` will be stored in the path parameter `path`. If the request URL is `/public/media/profile.png`, `path` path parameter will hold value `media/profile.png`.
+For example, the route handler will match any path beginning with `/api/1/`. The value of variable path will be the path sub-string that follows the matched `/api/1/`. If the request URL is `/api/1/what/ever`, `path` will hold `what/ever`.
 
 # References
 
