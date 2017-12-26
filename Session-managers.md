@@ -2,7 +2,7 @@
 
 1. Parsing the session from the request
 2. Loading the session from back-end (if there exists one)
-3. Writing back the updates session data at the end of the request chain
+3. Writing back the updated session data at the end of the request chain
 
 The `SessionManager` for a `Jaguar` server can be initialized during the construction of `Jaguar` object using [`sessionManager`][Doc::Jaguar::sessionManager] named parameter. By default, [`CookieSessionManager`][Doc::CookieSessionManager] is used.
 
