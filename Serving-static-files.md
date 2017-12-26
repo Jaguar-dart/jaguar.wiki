@@ -39,3 +39,7 @@ Contains a full working example showcasing different ways in which static files 
 # References
 
 1. [Jaguar Dart: Serving static files](https://medium.com/@tejainece/jaguar-dart-serving-static-files-6452e922bfac)
+
+# What's next?
+
+In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization), learn how to write JSON REST API calls using built-in Jaguar serialization features.
