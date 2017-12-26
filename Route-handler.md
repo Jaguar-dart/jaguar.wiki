@@ -1,5 +1,24 @@
-A Route handler is a function or method that processes an incoming HTTP [`Request`][] and send back the resulting [`Response`][]. To achieve this, the function prototype of route handler is of the form:
+A Route handler is a function or method that processes an incoming HTTP [`Request`][] and sends back the resulting [`Response`][]. 
+
+To achieve this, the prototype of route handler is of the form:
 
 ```dart
 typedef FutureOr<dynamic> RouteFunc(Context ctx);
+```
+
+The `Context` provides context to a HTTP request. Among other things, it contains the `Request` object of the current HTTP request as member [`req`][].
+
+Note that the return type of the route handler is not `Response` but `dynamic`. This is because, in cases where the return value is not `Response`, Jaguar will automatically build a `Response` object from the returned value. 
+
+Here is an example of adding a simple route handler function to Jaguar server:
+
+```dart
+import 'package:jaguar/jaguar.dart';
+
+main() async {
+  final server = new Jaguar(); // Serves the API at localhost:8080 by default
+  // Add a route handler for 'GET' method at path '/hello'
+  server.get('/hello', (Context ctx) => 'Hello world!');
+  await server.serve();
+}
 ```
