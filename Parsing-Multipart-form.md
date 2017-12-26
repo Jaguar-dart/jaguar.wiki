@@ -38,7 +38,7 @@ Future<Response<String>> upload(Context ctx) async {
 
 # Example projects
 
-1. [Upload files](https://github.com/jaguar-examples/upload_file)
+1. [Upload files](https://github.com/jaguar-examples/upload_file)  
 Example showing how to leverage `bodyAsFormData` and `BinaryFormField` to upload files to the server.
 
 # What's next?
