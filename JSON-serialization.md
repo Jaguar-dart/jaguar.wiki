@@ -38,7 +38,7 @@ The [`Response`][Doc::Response] class has a [`json`][Doc::Response::json] static
 
 In this article, we only discussed serializing and deserializing to Dart built-in types. 
 
-In the next article, we will learn how to use `jaguar_serializer` package to serialize any PODO Dart object.
+In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization-using-jaguar_serializer), we will learn how to use `jaguar_serializer` package to serialize any PODO Dart object.
 
 [Doc::Request]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request-class.html
 [Doc::Response]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Response-class.html
