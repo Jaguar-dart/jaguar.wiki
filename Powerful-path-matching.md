@@ -48,3 +48,7 @@ The glob path segment (`*`) can be used as the last path segment to match all th
 ```dart
 server.get('/api/v1/*', (_) => 'v1 API deprecated!');
 ```
+
+# What's next?
+
+In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Path-parameters), we will learn how to capture the values of the path variables using path parameters.
