@@ -31,7 +31,7 @@ With `path` `/static/*`, the request path to directory path mapping is as follow
 
 [Docs::Jaguar::staticFiles]: https://www.dartdocs.org/documentation/jaguar/0.6.23/jaguar/Jaguar/staticFiles.html
 
-# Example repositories
+# Example project
 
 1. [static_files](https://github.com/jaguar-examples/static_file)  
 Contains a full working example showcasing different ways in which static files can be served with Jaguar.
