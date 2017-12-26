@@ -10,6 +10,8 @@ main() async {
 }
 ```
 
+[Doc::Jaguar]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Jaguar-class.html
+[Doc::SessionManager]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/SessionManager-class.html
 [Doc::Jaguar::sessionManager]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Jaguar/sessionManager.html
 
 # Session storage
