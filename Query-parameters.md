@@ -49,4 +49,4 @@ Class [`QueryParams`][Doc::QueryParams] also supports accessing of query paramet
 
 [Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
 [Doc::Context::queryParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/queryParams.html
-[Doc::PathParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/PathParams-class.html
+[Doc::QueryParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/QueryParams-class.html
