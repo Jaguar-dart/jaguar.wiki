@@ -4,6 +4,8 @@
 2. Loading the session from back-end (if there exists one)
 3. Writing back the updated session data at the end of the request chain
 
+# Configuration
+
 The `SessionManager` of a `Jaguar` server can be initialized during the construction of `Jaguar` object using [`sessionManager`][Doc::Jaguar::sessionManager] named parameter. By default, [`CookieSessionManager`][Doc::CookieSessionManager] is used.
 
 ```dart
@@ -16,7 +18,9 @@ main() async {
 }
 ```
 
-This provides adding custom session back-ends by implementing `SessionManager` interface. A few such interfaces already exists to make developer's life easier:
+# Extendable session infrastructure
+
+This enables adding custom session back-ends by implementing `SessionManager` interface. A few such interfaces already exists to make developer's life easier:
 
 1. [Cookie sessions]()
 2. [JWT sessions stored on Cookie]()
@@ -24,6 +28,14 @@ This provides adding custom session back-ends by implementing `SessionManager` i
 4. [MongoDB as session store]()
 
 In this article, we will explore only `CookieSessionManager`. The remaining `SessionManagers` shall be discussed in upcoming articles.
+
+# CookieSessionManager
+
+> TODO
+
+# What's next?
+
+> TODO
 
 [Doc::CookieSessionManager]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/CookieSessionManager-class.html
 [Doc::Jaguar]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Jaguar-class.html
