@@ -16,6 +16,7 @@
 * Context object
 * [Path parameters](https://github.com/Jaguar-dart/jaguar/wiki/Path-parameters)
 * [Query parameters](https://github.com/Jaguar-dart/jaguar/wiki/Query-parameters)
+* [Serving static files](https://github.com/Jaguar-dart/jaguar/wiki/Serving-static-files)
 * Using Interceptors and Interceptor results
 * Context variables
 * [Writing new Interceptors](https://github.com/Jaguar-dart/jaguar/wiki/Interceptors)
