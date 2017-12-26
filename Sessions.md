@@ -1,7 +1,7 @@
 Session provides a way to store data about a particular set of requests and share that data across those requests. Typical use cases are:
 
-1. Store items added to shopping cart in retail application
-2. Store information about user logged-in to the application
+1. Store information about user logged-in to the application  
+2. Store items added to shopping cart in retail application  
 
 Session data consists of key-value string pairs.
 
