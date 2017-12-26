@@ -27,7 +27,7 @@ main() async {
 
 In this article, we saw how to invoke a route handler when the request uri exactly matches `/hello`. 
 
-In the next article, *Path matching*, we will learn to take advantage of Jaguar's powerful path matching techniques to invoke route handlers based on regular expressions and globs.
+In the next article, [*Path matching*](https://github.com/Jaguar-dart/jaguar/wiki/Powerful-path-matching), we will learn to take advantage of Jaguar's powerful path matching techniques to invoke route handlers based on regular expressions and globs.
 
 [Doc::Request]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request-class.html
 [Doc::Response]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Response-class.html
