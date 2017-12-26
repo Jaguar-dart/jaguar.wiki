@@ -30,3 +30,12 @@ With `path` `/static/*`, the request path to directory path mapping is as follow
 2. `/static/one/index.html` -> `directory.path` + `one/index.html`
 
 [Docs::Jaguar::staticFiles]: https://www.dartdocs.org/documentation/jaguar/0.6.23/jaguar/Jaguar/staticFiles.html
+
+# Example repositories
+
+1. [static_files](https://github.com/jaguar-examples/static_file)  
+Contains a full working example showcasing different ways in which static files can be served with Jaguar.
+
+# References
+
+1. [Jaguar Dart: Serving static files](https://medium.com/@tejainece/jaguar-dart-serving-static-files-6452e922bfac)
