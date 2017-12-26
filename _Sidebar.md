@@ -1,27 +1,31 @@
 [Get started](https://github.com/Jaguar-dart/jaguar/wiki/Getting-Started)  
 [Example projects](https://github.com/Jaguar-examples)  
+[Documentation](https://www.dartdocs.org/documentation/jaguar/latest/index.html)
 
 ### Basics
 
 * [Route handler](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler)  
-* [Request object](https://github.com/Jaguar-dart/jaguar/wiki/Request-object)  
-* [Response object](https://github.com/Jaguar-dart/jaguar/wiki/Response-object)  
-* [Context object](https://github.com/Jaguar-dart/jaguar/wiki/Context-object)  
 * [Path parameters](https://github.com/Jaguar-dart/jaguar/wiki/Path-parameters)  
 * [Query parameters](https://github.com/Jaguar-dart/jaguar/wiki/Query-parameters)  
 * [Serving static files](https://github.com/Jaguar-dart/jaguar/wiki/Serving-static-files)  
 
-Serialization & parsing body
+### JSON serialization
 
 * [JSON serialization](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization)
 * [JSON serialization using jaguar_serializer](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization-using-jaguar_serializer)
+
+### Forms
+
 * [Parsing url encoded form body (application/x-www-form-urlencoded)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-url-encoded-form-body)
 * [Parsing form-data body (multipart/form-data)](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-form-data-body)
 * [Uploading files](https://github.com/Jaguar-dart/jaguar/wiki/Uploading-files)
 
-Sessions, Authentication and Authorization
+### Sessions
 
 * SessionManager
+
+### Authentication
+
 * Authentication
   * Basic authentication
   * Username-password authentication
@@ -30,7 +34,7 @@ Sessions, Authentication and Authorization
 
 > TODO
 
-OAuth
+### OAuth
 
 > TODO
 
@@ -74,3 +78,8 @@ OAuth
 
 > TODO
 
+Documentation
+
+* [Request object](https://github.com/Jaguar-dart/jaguar/wiki/Request-object)  
+* [Response object](https://github.com/Jaguar-dart/jaguar/wiki/Response-object)  
+* [Context object](https://github.com/Jaguar-dart/jaguar/wiki/Context-object)  
