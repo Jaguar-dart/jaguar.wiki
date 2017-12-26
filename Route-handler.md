@@ -6,7 +6,7 @@ To achieve this, the prototype of route handler is of the form:
 typedef FutureOr<dynamic> RouteFunc(Context ctx);
 ```
 
-The [`Context`][Doc::Context] encapsulates the entire context of a HTTP request. Among other things, it contains the `Request` object of the current HTTP request as member [`req`][Doc::Context::req].
+The [`Context`][Doc::Context] encapsulates the entire context of a HTTP request. Among other things, it contains the [`Request`][Doc::Request] object of the current HTTP request as member [`req`][Doc::Context::req].
 
 Note that the return type of the route handler is not `dynamic` as opposed to the expected [`Response`][Doc::Response]. This is because, in cases where the return value is not [`Response`][Doc::Response], Jaguar will automatically build a `Response` object from the returned value. 
 
