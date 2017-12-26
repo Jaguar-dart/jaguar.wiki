@@ -112,6 +112,10 @@ For example, the route handler will match any path beginning with `/api/1/`. The
 
 * [Route paths and path variables in Jaguar.dart](https://medium.com/@tejainece/route-paths-and-path-variables-in-jaguar-dart-344525b94542)
 
+# What's next
+
+In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Query-parameters), We will explore accessing Query parameters in Jaguar.
+
 [Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
 [Doc::Context::pathParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/pathParams.html
 [Doc::PathParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/PathParams-class.html
