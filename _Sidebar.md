@@ -46,11 +46,7 @@
 MongoDb
 
 * [Establish connection](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection)
-* [Insert a document](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Insert-a-record)
-* [Get a document by Id](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Get-a-document-by-Id)
-* Get all documents
-* Update a document
-* Delete a document
+* [CRUD operations](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-CRUD-operations)
 
 ### PostgreSQL
 
