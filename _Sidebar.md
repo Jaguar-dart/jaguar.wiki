@@ -35,8 +35,6 @@
 * Authorization
 * OAuth
 
-> TODO
-
 ### Database
 
 * MongoDb
