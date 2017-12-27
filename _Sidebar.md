@@ -77,6 +77,17 @@
 
 > TODO
 
+### Security
+
+* SSL/TLS/HTTPS
+* CORS
+
+### Deployment
+
+* systemd
+* Docker
+* AppEngine
+
 ### API Documentation
 
 * [Request object](https://github.com/Jaguar-dart/jaguar/wiki/Request-object)  
