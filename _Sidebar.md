@@ -10,7 +10,7 @@
 * [Query parameters](https://github.com/Jaguar-dart/jaguar/wiki/Query-parameters)  
 * [Serving static files](https://github.com/Jaguar-dart/jaguar/wiki/Serving-static-files)  
 
-### JSON serialization
+**JSON serialization**
 
 * [JSON serialization](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization)
 * [JSON PODO serialization](https://github.com/Jaguar-dart/jaguar/wiki/JSON-PODO-serialization)
