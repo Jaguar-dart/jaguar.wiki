@@ -29,13 +29,10 @@
 
 ### Authentication
 
-* Authentication
-  * Basic authentication
-  * Username-password authentication
-  * Username-password JSON authentication
+* Basic authentication
+* Form authentication
+* JSON authentication
 * Authorization
-
-> TODO
 
 ### OAuth
 
