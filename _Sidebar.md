@@ -15,49 +15,40 @@
 * [JSON serialization](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization)
 * [JSON PODO serialization](https://github.com/Jaguar-dart/jaguar/wiki/JSON-PODO-serialization)
 
-### Forms
+**Forms**
 
 * [Form](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-url-encoded-form)
 * [Multipart form](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-Multipart-form)
 * [Uploading files](https://github.com/Jaguar-dart/jaguar/wiki/Uploading-files)
 
-### Sessions
+**Sessions**
 
 * [Sessions](https://github.com/Jaguar-dart/jaguar/wiki/Sessions)
 * [Session manager](https://github.com/Jaguar-dart/jaguar/wiki/Session-managers)
 * JWT Sessions
 
-### Authentication
+**Authentication**
 
 * Basic authentication
 * Form authentication
 * JSON authentication
 * Authorization
-
-### OAuth
+* OAuth
 
 > TODO
 
 ### Database
 
-MongoDb
-
-* [Establish connection](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection)
-* [CRUD operations](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-CRUD-operations)
-
-PostgreSQL
-
-* [Establish connection](https://github.com/Jaguar-dart/jaguar/wiki/PostgreSQL:-Establish-connection)
-* CRUD operations
-
-MySQL
-
-* Establish connection
-* CRUD operations
-
-ORM
-
-> TODO
+* MongoDb
+  * [Establish connection](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection)
+  * [CRUD operations](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-CRUD-operations)
+* PostgreSQL
+  * [Establish connection](https://github.com/Jaguar-dart/jaguar/wiki/PostgreSQL:-Establish-connection)
+  * CRUD operations
+* MySQL
+  * Establish connection
+  * CRUD operations
+* ORM
 
 ### Security
 
