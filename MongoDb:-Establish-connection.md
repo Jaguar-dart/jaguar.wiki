@@ -1,7 +1,3 @@
-## Packages Used
-
-* `mongo-dart` : MongoDB client for Dart.
-
 # Establish connection
 
 `open` method on `Db` object is used to establish connection to mongo database. `close` method on `Db` object is used to release the connection at the end of the route handler.
