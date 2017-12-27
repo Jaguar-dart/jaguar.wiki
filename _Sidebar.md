@@ -3,7 +3,6 @@
 * [Documentation](https://www.dartdocs.org/documentation/jaguar/latest/index.html)
 
 **Basics**
-
 * [Route handler](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler)  
 * [Path matching](https://github.com/Jaguar-dart/jaguar/wiki/Powerful-path-matching)  
 * [Path parameters](https://github.com/Jaguar-dart/jaguar/wiki/Path-parameters)  
