@@ -1,4 +1,4 @@
-## Model & Codecs:
+# Model & Codecs:
 Lets assume the following model and serializers:
 
 ```dart
@@ -40,7 +40,7 @@ final TodoItemMongoSerializer mongoSerializer = new TodoItemMongoSerializer();
 
 In next section, we will see how to insert a document of this model into mongo database.
 
-## Inserting document
+# Create/insert a document
 
 ```dart
 const String mongoUrl = 'mongodb://localhost:27017/myproject'; // MongoDb URL
@@ -63,6 +63,30 @@ class TodoApi {
 
     Map res = await coll.findOne(mgo.where.id(mgo.ObjectId.parse(id))); // Retrieve the model
     return Response.json(res); // Return JSON response
+  }
+}
+```
+
+# Read/find/get a document
+
+```dart
+const String mongoUrl = 'mongodb://localhost:27017/myproject'; // MongoDb URL
+const todoColl = "todo";
+
+@Api(path: '/api/todos')
+@WrapOne(#mongo)
+class TodoApi {
+  MongoDB mongo(Context ctx) => new MongoDb(mongoUrl);
+
+  @Get(path: '/:id')  
+  Future<Response<String>> getById(Context ctx) async {    
+    String id = ctx.pathParams['id'];  // Get Id from the path parameters
+    mgo.Db db = ctx.getInput<mgo.Db>(MongoDb);  // Get mongo database connection
+    final coll = db.collection(todoColl);  // Get the collection
+    Map got = await coll.findOne(mgo.where.id(mgo.ObjectId.parse(id)));  // Fetch by Id
+    TodoItem item = mongoSerializer.fromMap(got);  // Deserialize from Mongo
+    Map ret = jsonSerializer.toMap(item);  // Serialize to JSON
+    return Response.json(_mgoToJson(ret));  // Return JSON response
   }
 }
 ```
