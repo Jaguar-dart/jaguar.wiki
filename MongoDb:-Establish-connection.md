@@ -1,4 +1,10 @@
-# Establish connection
+# Without using interceptor
+
+## Packages Used
+
+* `mongo-dart` : MongoDB client for Dart.
+
+## Establish connection
 
 `open` method on `Db` object is used to establish connection to mongo database. `close` method on `Db` object is used to release the connection at the end of the route handler.
 
@@ -19,12 +25,14 @@ class TodoApi {
 }
 ```
 
+# Using interceptor
+
 ## Packages Used
 
 * `mongo-dart` : MongoDB client for Dart.
 * `jaguar_mongo` : mongo interceptor for Jaguar.
 
-# Establish connection
+## Establish connection
 
 `jaguar_mongo` package provides `MongoDB` interceptor to establish a connection before the route handler and release the connection after the route handler. `MongoDB` interceptor accepts URL to mongo database.
 
@@ -43,3 +51,11 @@ class TodoApi {
   }
 }
 ```
+
+# References
+
+> TODO
+
+# What's next?
+
+In the next article, we will learn how to perform CRUD operations on MongoDb.
