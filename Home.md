@@ -8,3 +8,5 @@
 * [Example projects](https://github.com/Jaguar-examples)  
 * [Documentation](https://www.dartdocs.org/documentation/jaguar/latest/index.html)
 
+[![asciicast](https://asciinema.org/a/125171.png)](https://asciinema.org/a/125171)
+
