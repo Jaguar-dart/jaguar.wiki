@@ -48,27 +48,17 @@ MongoDb
 * [Establish connection](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection)
 * [CRUD operations](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-CRUD-operations)
 
-### PostgreSQL
+PostgreSQL
 
-* [Establish connection using Interceptor](https://github.com/Jaguar-dart/jaguar/wiki/PostgreSQL:-Establish-connection-using-Interceptor)
-* [Establish connection manually](https://github.com/Jaguar-dart/jaguar/wiki/PostgreSQL:-Establish-connection-manually)
-* Insert a record
-* Get a record by Id
-* Get all records
-* Update a record
-* Delete a record
+* [Establish connection](https://github.com/Jaguar-dart/jaguar/wiki/PostgreSQL:-Establish-connection)
+* CRUD operations
 
-### MySQL
+MySQL
 
-* Establish connection using Interceptor
-* Establish connection manually
-* Insert a record
-* Get a record by Id
-* Get all records
-* Update a record
-* Delete a record
+* Establish connection
+* CRUD operations
 
-### ORM
+ORM
 
 > TODO
 
