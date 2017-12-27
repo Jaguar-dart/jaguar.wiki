@@ -2,7 +2,7 @@
 * [Example projects](https://github.com/Jaguar-examples)  
 * [Documentation](https://www.dartdocs.org/documentation/jaguar/latest/index.html)
 
-### Basics
+**Basics**
 
 * [Route handler](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler)  
 * [Path matching](https://github.com/Jaguar-dart/jaguar/wiki/Powerful-path-matching)  
