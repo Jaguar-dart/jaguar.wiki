@@ -48,8 +48,8 @@
 
 ### Security
 
-* HTTPS
-  * Self signed certificate
+* [HTTPS](https://github.com/Jaguar-dart/jaguar/wiki/HTTPS)
+  * [Self signed certificate](https://github.com/Jaguar-dart/jaguar/wiki/Self-signed-SSL-certificate)
   * Let's Encrypt certificate
 * CORS
 
