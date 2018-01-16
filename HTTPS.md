@@ -11,7 +11,7 @@ Given certificate and private key in PEM format, a `SecurityContext` can be crea
 
 `useCertificateChain` and `usePrivateKey` methods load certificate and private key from the path provided.
 
-**NOTE**: If you don't have a certificate already, learn how to [create a self signed certificate](https://github.com/Jaguar-dart/jaguar/wiki/Self-signed-SSL-certificate) or acquire certificate from letsencrypt.
+**NOTE**: If you don't have a certificate already, learn how to [create a self signed certificate](https://github.com/Jaguar-dart/jaguar/wiki/Self-signed-SSL-certificate) or [acquire certificate from letsencrypt](https://github.com/Jaguar-dart/jaguar/wiki/Let's-encrypt).
 
 `Jaguar` constructor accepts security configuration through parameter `securityContext`.
 
