@@ -48,7 +48,9 @@
 
 ### Security
 
-* SSL/TLS/HTTPS
+* HTTPS
+  * Self signed certificate
+  * Let's Encrypt certificate
 * CORS
 
 ### Deployment
