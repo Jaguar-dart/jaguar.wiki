@@ -50,7 +50,7 @@
 
 * [HTTPS](https://github.com/Jaguar-dart/jaguar/wiki/HTTPS)
   * [Self signed](https://github.com/Jaguar-dart/jaguar/wiki/Self-signed-SSL-certificate)
-  * Let's Encrypt
+  * [Let's Encrypt](https://github.com/Jaguar-dart/jaguar/wiki/Let's-encrypt)
 * CORS
 
 ### Deployment
