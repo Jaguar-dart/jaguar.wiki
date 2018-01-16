@@ -13,7 +13,7 @@ Given certificate and private key in PEM format, a `SecurityContext` can be crea
 
 **NOTE**: If you don't have a certificate already, learn how to [create a self signed certificate](https://github.com/Jaguar-dart/jaguar/wiki/Self-signed-SSL-certificate) or acquire certificate from letsencrypt.
 
-`Jaguar` constructor accepts security context configuration using parameter `securityContext`.
+`Jaguar` constructor accepts security configuration through parameter `securityContext`.
 
 ```dart
 final server = new Jaguar(securityContext: security);
