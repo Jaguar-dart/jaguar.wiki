@@ -6,7 +6,7 @@ typedef FutureOr<dynamic> RouteFunc(Context ctx);
 
 The [`Context`][Doc::Context] encapsulates the entire context of a HTTP request. Among other things, it exposes the HTTP [`Request`][Doc::Request] as member [`req`][Doc::Context::req].
 
-Here is an example of adding a simple route handler function to Jaguar server at route path `/hello`:
+Here is an example of adding a simple route handler function to Jaguar server at HTTP path `/hello`:
 
 ```dart
 import 'package:jaguar/jaguar.dart';
