@@ -15,13 +15,7 @@ Query parameters are often used to send post/put data of the request. For exampl
     final int index = int.parse(ctx.queryParams['index']);
     return quotes[index + 1];
   });
-```
-
-# DynamicDottableMap
-`queryParams` is of type [`QueryParams`][Doc::QueryParams], which is extended from [`DynamicDottableMap`][Doc::DynamicDottableMap]. This offers some nice features like:
-
-1. Type casting  
-2. Accessing Query parameters as properties  
+``` 
 
 ## Type casting
 
