@@ -1,4 +1,4 @@
-Decoding JSON request body and writing encoded JSON back to the response are some of the most common tasks involved in implementing REST APIs. 
+Decoding JSON request body and writing JSON response are basic tasks of REST APIs. 
 
 It is for this reason, Jaguar has built-in support for JSON serialization. [`Request`][Doc::Request] and [`Response`][Doc::Response] classes provide methods to make JSON serialization easy to use.
 
