@@ -16,8 +16,7 @@
 
 **Forms**
 * [Form](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-url-encoded-form)
-* [Multipart form](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-Multipart-form)
-* [Uploading files](https://github.com/Jaguar-dart/jaguar/wiki/Uploading-files)
+* [Multipart form](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-Multipart-form)  
 
 **Sessions**
 
