@@ -23,7 +23,7 @@ Variable path segments can be further extended to match based on Regex patterns.
 
 ```dart
   server.get('/api/user/:id/setting',
-      (ctx) => 'Settings requested for user ${ctx.pathParams.id}!',
+      (ctx) => 'Settings requested for user ${ctx.pathParams['id']}!',
       pathRegEx: {'id': r'^[0-9]{1,3}$'});
 ```
 
