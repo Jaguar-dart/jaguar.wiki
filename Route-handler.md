@@ -1,4 +1,4 @@
-A Route handler is a function or method that processes an incoming HTTP [`Request`][Doc::Request] and sends back the [`Response`][Doc::Response]. 
+A Route handler is a function or method that processes an incoming HTTP [`Request`][Doc::Request] and returns the [`Response`][Doc::Response]. 
 
 To achieve this, the prototype of route handler is of the form:
 
