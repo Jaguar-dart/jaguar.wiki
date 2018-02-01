@@ -2,7 +2,7 @@ Query parameters are name-value pairs sent as part of the request URL following 
 
 **Example:**
 
-> POST example.com/todo/1234?**name=jaguar&message=hello&at=5**
+POST example.com/todo/1234?**name=jaguar&message=hello&at=5**
 
 Query parameters are often used to send post/put data of the request. For example, HTML forms with simple inputs are usually encoded as query parameters. Query parameters are also used to send extra parameters of the request.
 
