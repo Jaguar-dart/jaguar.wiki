@@ -8,7 +8,7 @@ Query parameters are often used to send post/put data of the request. For exampl
 
 # Accessing Query parameters
 
-[`queryParams`][Doc::Context::queryParams] method on [`Context`][Doc::Context] object shall be used to obtain a query parameter by name.
+[`query`][Doc::Context::query] method on [`Context`][Doc::Context] object shall be used to obtain a query parameter by name.
 
 ```dart
   server.get('/api/quote', (ctx) {
@@ -32,21 +32,11 @@ Query parameter `index` is converted to `int` using `int.parse` function.
 
 All these methods take an optional `defaultValue` argument, which is returned if the conversion fails.  
 
-## Accessing Query parameters as properties
-Class [`QueryParams`][Doc::QueryParams] also supports accessing of query parameters as properties using *dot* notation.
-
-```dart
-  server.get('/api/quote', (ctx) {
-    final int index = int.parse(ctx.queryParams.index]);
-    return quotes[index + 1];
-  });
-```
-
 # What's next?
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Serving-static-files), we will learn how to serve static files using Jaguar.
 
 [Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
-[Doc::Context::queryParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/queryParams.html
+[Doc::Context::query]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/query.html
 [Doc::QueryParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/QueryParams-class.html
 [Doc::DynamicDottableMap]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/DynamicDottableMap-class.html
