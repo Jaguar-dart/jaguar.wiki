@@ -27,9 +27,9 @@ Variable path segments can be further extended to match based on Regex patterns.
       pathRegEx: {'id': r'^[0-9]{1,3}$'});
 ```
 
-Observe how:
+Notice how:
 
-1. The path segment is given the name `id` in /api/user/**:id**/setting  
+1. The variable path segment is given the name `id` in /api/user/**:id**/setting  
 2. The Regex pattern `'^[0-9]{1,3}$'` is associated to path variable `id`
 
 The route handler above will be invoked for the following request paths:
