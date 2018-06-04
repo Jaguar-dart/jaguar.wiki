@@ -1,4 +1,4 @@
-A [RouteHandler][Doc::RouteHandler] is a function or method that processes an incoming HTTP [`Request`][Doc::Request] and returns the [`Response`][Doc::Response]. The prototype of [route handler][Doc::RouteHandler] is:
+A [RouteHandler][Doc::RouteHandler] is a function, method or closure that processes an incoming HTTP [`Request`][Doc::Request] and returns the [`Response`][Doc::Response]. The prototype of [route handler][Doc::RouteHandler] is:
 
 ```dart
 typedef FutureOr<dynamic> RouteHandler(Context ctx);
