@@ -1,7 +1,7 @@
-A Route handler is a function or method that processes an incoming HTTP [`Request`][Doc::Request] and returns the [`Response`][Doc::Response]. The prototype of route handler is:
+A [RouteHandler][Doc::RouteHandler] is a function or method that processes an incoming HTTP [`Request`][Doc::Request] and returns the [`Response`][Doc::Response]. The prototype of [route handler][Doc::RouteHandler] is:
 
 ```dart
-typedef FutureOr<dynamic> RouteFunc(Context ctx);
+typedef FutureOr<dynamic> RouteHandler(Context ctx);
 ```
 
 The [`Context`][Doc::Context] encapsulates the entire context of a HTTP request. Among other things, it exposes the HTTP [`Request`][Doc::Request] as member [`req`][Doc::Context::req].
@@ -31,3 +31,4 @@ In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Powerful-path-m
 [Doc::Response]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Response-class.html
 [Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
 [Doc::Context::Req]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/req.html
+[Doc::RouteHandler]. https://pub.dartlang.org/documentation/jaguar/latest/jaguar/RouteHandler.html
