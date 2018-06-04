@@ -1,4 +1,4 @@
-Besides vanilla *exact* path matching we saw in [an earlier article](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler), Jaguar also supports advanced techniques to invoke route handlers based on regular expression matching and globs. We will explore these techniques in this article.
+Besides *exact* path matching we saw in [an earlier article](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler), Jaguar also supports advanced techniques to invoke route handlers based on regular expression matching and globs. We will explore these techniques in this article.
 
 # Variable path segment
 
