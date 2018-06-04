@@ -31,4 +31,4 @@ In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Powerful-path-m
 [Doc::Response]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Response-class.html
 [Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
 [Doc::Context::Req]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/req.html
-[Doc::RouteHandler]. https://pub.dartlang.org/documentation/jaguar/latest/jaguar/RouteHandler.html
+[Doc::RouteHandler]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/RouteHandler.html
