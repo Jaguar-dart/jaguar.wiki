@@ -48,7 +48,7 @@ It provides option to sign and verify session data for security against tamperin
 
 # What's next?
 
-In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/JWT-sessions), we will learn how to use JWT tokens for session storage in Jaguar.
+In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/What-is-JWT-token%3F), we will learn what a JWT tokens  is.
 
 [Doc::CookieSessionManager]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/CookieSessionManager-class.html
 [Doc::Jaguar]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Jaguar-class.html
