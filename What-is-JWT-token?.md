@@ -6,6 +6,10 @@ A JSON data contains three parts:
 
 **Header.Body.Signature**
 
+Example:
+
+![Example JWT token](https://cdn.auth0.com/content/jwt/encoded-jwt3.png)
+
 ## Header
 
 Header contains, among other things, what algorithm is used to sign the token.
