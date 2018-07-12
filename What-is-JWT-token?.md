@@ -58,4 +58,4 @@ Issued at Claim is stored as `iat` in the JWT body. It specifies the seconds sin
 
 # What's next?
 
-In the [next article](), we will explore how to use MongoDb as session store.
+In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Sessions-on-JWT), we will explore how to use store sessions on JWT.
