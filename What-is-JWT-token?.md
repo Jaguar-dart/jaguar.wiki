@@ -2,7 +2,7 @@
 
 Json Web Token is just a JSON data encoded and signed with a private key. Since it is signed, it is impossible to tamper the data. In the presence of the private key, the data can be verified (for integrity and authenticity) across multiple servers.
 
-A JSON data contains three parts:
+The JWT token consists of three parts:
 
 **Header.Body.Signature**
 
