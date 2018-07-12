@@ -25,10 +25,10 @@ main() async {
 `config` takes the information required to issue, sign and decode JWT tokens. Some of the important
 parameters are:
 
-`issuer`: Issuer used in [`iss`](https://github.com/Jaguar-dart/jaguar/wiki/What-is-JWT-token%3F#issuer-claim) field of JWT
-`audience`: Audience used in [`aud`](https://github.com/Jaguar-dart/jaguar/wiki/What-is-JWT-token%3F#expiry) field of JWT
-`maxAge`: Period for which the token is valid
-**`hmacKey`**: The key used to sign the JWT tokens. **Keep this key a secret.**
+* `issuer`: Issuer used in [`iss`](https://github.com/Jaguar-dart/jaguar/wiki/What-is-JWT-token%3F#issuer-claim) field of JWT
+* `audience`: Audience used in [`aud`](https://github.com/Jaguar-dart/jaguar/wiki/What-is-JWT-token%3F#expiry) field of JWT
+* `maxAge`: Period for which the token is valid
+* **`hmacKey`**: The key used to sign the JWT tokens. **Keep this key a secret.**
 
 > TODO
 
