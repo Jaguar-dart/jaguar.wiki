@@ -28,7 +28,7 @@ Since the Session data is just a key-value pairs, it can be stored as JSON paylo
 
 # Claims
 
-Claims are fields in JSON data section of the token. The establish certain information the token like when it was issued, who issued it, whom it is intended for, etc.
+Claims are fields in JSON data section of the token. The establish certain information about the token like when it was issued, who issued it, whom it is intended for, etc.
 
 ## Issuer claim
 
