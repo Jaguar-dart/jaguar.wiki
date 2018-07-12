@@ -54,8 +54,6 @@ Expiry Claim is stored as `exp` in the JWT body. It specifies the seconds since 
 
 Issued at Claim is stored as `iat` in the JWT body. It specifies the seconds since epoch at which the token was issued.
 
-> TODO
-
 # What's next?
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Sessions-on-JWT), we will explore how to use store sessions on JWT.
