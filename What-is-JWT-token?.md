@@ -24,7 +24,7 @@ Signature contains, depending on the selected algorithm (specified in Header sec
 
 # Session on JWT
 
-Since the Session data is just a key-value pair, it can be stored as JSON payload in the JWT token.
+Since the Session data is just a key-value pairs, it can be stored as JSON payload in the JWT token.
 
 # Claims
 
