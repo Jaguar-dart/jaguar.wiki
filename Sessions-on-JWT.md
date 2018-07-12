@@ -30,7 +30,19 @@ parameters are:
 * `maxAge`: Period for which the token is valid
 * **`hmacKey`**: The key used to sign the JWT tokens. **Keep this key a secret.**
 
-> TODO
+```dart
+const jwtConfig = const JwtConfig('sdgdflgujsdgndsflkgjsdlnwertwert78676',
+    issuer: 'jaguar.com');
+```
+
+# Configuring transport
+
+Use `io` to configure how session data is transported. Built-in options are:
+  1. `SessionIoCookie`: Stores token in cookie
+  2. `SessionIoAuthHeader`: Stores token in authorization header
+  3. `SessionIoHeader`: Stores token in header
+
+By default, `JwtSession` uses `SessionIoAuthHeader`.
 
 # What's next?
 
