@@ -1,4 +1,4 @@
-Decoding JSON request body and writing JSON response are basic tasks of REST APIs. It is for this reason, Jaguar has built-in support for JSON serialization. [`Request`][Doc::Request] and [`Response`][Doc::Response] classes provide methods to make JSON serialization easy to use.
+Decoding JSON request body and writing JSON response are basic tasks of REST APIs. It is for this reason, Jaguar has built-in support for JSON serialization. [`Context`][Doc::Request] and [`Response`][Doc::Response] classes provide methods to make JSON serialization easy to use.
 
 # Decoding JSON request  
 
@@ -38,6 +38,7 @@ In this article, we only discussed serializing and deserializing to Dart built-i
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/JSON-PODO-serialization), we will learn how to use `jaguar_serializer` package to serialize any PODO Dart object.
 
+[Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
 [Doc::Request]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request-class.html
 [Doc::Response]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Response-class.html
 [Doc::Request::bodyAsJson]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request/bodyAsJson.html
