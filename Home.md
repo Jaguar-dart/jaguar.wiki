@@ -8,7 +8,7 @@
 * [Example projects](https://github.com/Jaguar-examples)  
 * [Documentation](https://www.dartdocs.org/documentation/jaguar/latest/index.html)
 
-[![asciicast](https://asciinema.org/a/125171.png)](https://asciinema.org/a/125171)
+Video showing how to setup your first Jaguar project:
 
 [![Setting up first project](https://img.youtube.com/vi/VPqNYtyF2G4/0.jpg)](https://www.youtube.com/watch?v=VPqNYtyF2G4)
 
