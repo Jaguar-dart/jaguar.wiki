@@ -10,5 +10,5 @@
 
 [![asciicast](https://asciinema.org/a/125171.png)](https://asciinema.org/a/125171)
 
-![Setting up first project](https://img.youtube.com/vi/VPqNYtyF2G4/0.jpg)](https://www.youtube.com/watch?v=VPqNYtyF2G4)
+[![Setting up first project](https://img.youtube.com/vi/VPqNYtyF2G4/0.jpg)](https://www.youtube.com/watch?v=VPqNYtyF2G4)
 
