@@ -1,8 +1,8 @@
-Decoding JSON request body and writing JSON response are basic tasks of REST APIs. It is for this reason, Jaguar has built-in support for JSON serialization. [`Context`][Doc::Request] and [`Response`][Doc::Response] classes provide methods to make JSON serialization easy to use.
+Decoding JSON request body and writing JSON response are basic tasks of REST APIs. It is for this reason, Jaguar has built-in support for JSON serialization. [`Context`][Doc::Context] and [`Response`][Doc::Response] classes provide methods to make JSON serialization easy to use.
 
 # Decoding JSON request  
 
-[`Request`][Doc::Request] object provides there methods to decode JSON body from the request:  
+[`Context`][Doc::Context] object provides there methods to decode JSON body from the request:  
 1. [`bodyAsJsonMap`][Doc::Request::bodyAsJsonMap]
     Deserializes request body into Dart Map
 2. [`bodyAsJsonList`][Doc::Request::bodyAsJsonList]
