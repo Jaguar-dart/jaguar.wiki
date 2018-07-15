@@ -4,9 +4,8 @@
 
 **Jaguar** is a batteries included, production ready HTTP server framework that is fast, simple and extensible.
 
-* <a href="https://jaguar-dart.github.io/tour/get_started/" target="_blank">Get started</a>  
 * [Example projects](https://github.com/Jaguar-examples)  
-* [Documentation](https://www.dartdocs.org/documentation/jaguar/latest/index.html)
+* [Documentation](https://pub.dartlang.org/documentation/jaguar/latest/)
 
 Video showing how to setup your first Jaguar project:
 
