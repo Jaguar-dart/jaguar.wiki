@@ -1,10 +1,10 @@
 Package [jaguar_session_jwt](https://pub.dartlang.org/packages/jaguar_session_jwt) provides:
 
-1. `SessionManager` to parse and store sessions from JWT
-2. `JwtConfig` to configure
+1. [`SessionManager`][SessionManager] to parse and store sessions from JWT
+2. [`JwtConfig`][JwtConfig] to configure
   1. Claims to issue a token
   2. `HMAC private key` to issue and verify tokens
-3. `JwtValidationConfig` to validate a token received
+3. [`JwtValidationConfig`][JwtValidationConfig] to validate a token received
 
 # Using Jwt Session manager
 
@@ -47,3 +47,7 @@ By default, `JwtSession` uses `SessionIoAuthHeader`.
 # What's next?
 
 > TODO
+
+[SessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/SessionManager-class.html
+[JwtConfig]: https://pub.dartlang.org/documentation/jaguar_session_jwt/latest/jaguar_session/JwtConfig-class.html
+[JwtValidationConfig]: https://pub.dartlang.org/documentation/jaguar_session_jwt/latest/jaguar_session/JwtValidationConfig-class.html
