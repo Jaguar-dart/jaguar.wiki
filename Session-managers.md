@@ -23,26 +23,25 @@ main() async {
 This enables adding custom session back-ends by implementing `SessionManager` interface. A few such interfaces already exists to make developer's life easier:
 
 1. [Cookie sessions][Doc::JaguarSessionManager]
-2. [JWT sessions stored on Cookie](https://www.dartdocs.org/documentation/jaguar_session_jwt/latest/jaguar_session/JwtCookieSession-class.html)
-3. [JWT sessions stored on authorization header](https://www.dartdocs.org/documentation/jaguar_session_jwt/latest/jaguar_session/JwtHeaderSession-class.html)
-4. [MongoDB as session store](https://www.dartdocs.org/documentation/jaguar_session_mongo/latest/jaguar_session_mongo/MgoCookieSession-class.html)
+2. [JWT sessions](https://pub.dartlang.org/documentation/jaguar_session_jwt/latest/jaguar_session/JwtSession-class.html)
+3. [MongoDB as session store](https://pub.dartlang.org/documentation/jaguar_session_mongo/latest/jaguar_session_mongo/MgoSession-class.html)
 
-In this article, we will explore only `CookieSessionManager`. The remaining `SessionManagers` shall be discussed in upcoming articles.
+In this article, we will explore only `JaguarSessionManager`. The remaining `SessionManager`s shall be discussed in upcoming articles.
 
-# CookieSessionManager
+# JaguarSessionManager
 
-`CookieSessionManager` is the default session manager used by Jaguar. It is a stateless session manager since it stores all the data on a cookie. 
+`JaguarSessionManager` is the default session manager used by Jaguar. It is a stateless session manager since it stores all the data on a cookie or header. 
 
-`expiry` named argument configures duration after which the session expires. `cookieName` named argument configures cookie on which the session data is stored.
+`expiry` named argument configures duration after which the session expires.
 
 ## Security
 
-It provides option to sign and verify session data for security against tampering of session data by the client. This can be configured using `hmacKey` named argument during construction.
+It provides option to sign and verify session data for security against tampering of session data by the client. This can be configured using `signerKey` named argument during construction.
 
 ```dart
   final String secretKey = "dfgdgerotewrk6ertrew4567656785678ghdfghdf56745674567";
-  final jaguar = new Jaguar(sessionManager: new CookieSessionManager(hmacKey: secretKey));
-  jaguar.addApiReflected(new LibraryApi());
+  final jaguar = Jaguar(sessionManager: CookieSessionManager(signerKey: secretKey));
+  jaguar.add(reflect(LibraryApi()));
   await jaguar.serve();
 ```
 
