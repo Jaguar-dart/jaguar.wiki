@@ -1,4 +1,3 @@
-* <a href="https://jaguar-dart.github.io/tour/get_started/" target="_blank">Get started</a>  
 * [Example projects](https://github.com/Jaguar-examples)  
 * [Documentation](https://www.dartdocs.org/documentation/jaguar/latest/index.html)
 
