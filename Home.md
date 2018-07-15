@@ -10,5 +10,5 @@
 
 Video showing how to setup your first Jaguar project:
 
-[![Setting up first project](https://img.youtube.com/vi/VPqNYtyF2G4/0.jpg)](https://www.youtube.com/watch?v=VPqNYtyF2G4)
+[![Setting up first project](https://raw.githubusercontent.com/Jaguar-dart/jaguar/master/jaguar/screenshots/thumbnail_setting_up.png)](https://www.youtube.com/watch?v=VPqNYtyF2G4)
 
