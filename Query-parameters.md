@@ -36,7 +36,7 @@ All these methods take an optional `defaultValue` argument, which is returned if
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Serving-static-files), we will learn how to serve static files using Jaguar.
 
-[Doc::Context]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context-class.html
-[Doc::Context::query]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Context/query.html
-[Doc::QueryParams]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/QueryParams-class.html
-[Doc::DynamicDottableMap]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/DynamicDottableMap-class.html
+[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context-class.html
+[Doc::Context::query]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/query.html
+[Doc::QueryParams]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/QueryParams-class.html
+[Doc::DynamicDottableMap]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/DynamicDottableMap-class.html
