@@ -29,8 +29,6 @@ With `path` `/static/*`, the request path to directory path mapping is as follow
 1. `/static/index.html` -> `directory.path` + `index.html`
 2. `/static/one/index.html` -> `directory.path` + `one/index.html`
 
-[Docs::Jaguar::staticFiles]: https://www.dartdocs.org/documentation/jaguar/0.6.23/jaguar/Jaguar/staticFiles.html
-
 # Example project
 
 1. [static_files](https://github.com/jaguar-examples/static_file)  
@@ -43,3 +41,5 @@ Contains a full working example showcasing different ways in which static files 
 # What's next?
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization), learn how to write JSON REST API calls using built-in Jaguar serialization features.
+
+[Docs::Jaguar::staticFiles]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Muxable/staticFiles.html
