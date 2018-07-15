@@ -12,8 +12,8 @@ The `SessionManager` of a `Jaguar` server can be initialized during the construc
 import 'package:jaguar_session_jwt/jaguar_session_jwt.dart';
 
 main() async {
-  final jaguar = new Jaguar(sessionManager: new JwtCookieSession(jwtConfig));
-  jaguar.addApiReflected(new LibraryApi());
+  final jaguar = Jaguar(sessionManager: JwtSession(jwtConfig));
+  jaguar.add(reflect(LibraryApi()));
   await jaguar.serve();
 }
 ```
@@ -50,7 +50,7 @@ It provides option to sign and verify session data for security against tamperin
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/What-is-JWT-token%3F), we will learn what a JWT tokens  is.
 
-[Doc::CookieSessionManager]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/CookieSessionManager-class.html
-[Doc::Jaguar]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Jaguar-class.html
-[Doc::SessionManager]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/SessionManager-class.html
-[Doc::Jaguar::sessionManager]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Jaguar/sessionManager.html
+[Doc::CookieSessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/JaguarSessionManager-class.html
+[Doc::Jaguar]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Jaguar-class.html
+[Doc::SessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/SessionManager-class.html
+[Doc::Jaguar::sessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Jaguar/sessionManager.html
