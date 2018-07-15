@@ -41,7 +41,7 @@ In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/JSON-PODO-seria
 [Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context-class.html
 [Doc::Request]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Request-class.html
 [Doc::Response]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Response-class.html
-[Doc::Request::bodyAsJson]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Request/bodyAsJson.html
-[Doc::Request::bodyAsJsonMap]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Request/bodyAsJsonMap.html
-[Doc::Request::bodyAsJsonList]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Request/bodyAsJsonList.html
+[Doc::Request::bodyAsJson]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsJson.html
+[Doc::Request::bodyAsJsonMap]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsJsonMap.html
+[Doc::Request::bodyAsJsonList]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsJsonList.html
 [Doc::Response::json]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Response/json.html
