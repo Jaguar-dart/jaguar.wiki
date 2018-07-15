@@ -45,11 +45,11 @@ Example showing how to leverage `bodyAsFormData` and `BinaryFormField` to upload
 
 In the [next article](), we will learn about Sessions and managing sessions in Jaguar.
 
-[Doc::Request]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request-class.html
-[Doc::Request::bodyAsFormData]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/Request/bodyAsFormData.html
-[Doc::StringFormField]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/StringFormField-class.html
-[Doc::BinaryFileFormField]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/BinaryFileFormField-class.html
-[Doc::TextFileFormField]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/TextFileFormField-class.html
-[Doc::StringFormField::value]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/StringFormField/value.html
-[Doc::BinaryFileFormField::value]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/BinaryFileFormField/value.html
-[Doc::TextFileFormField::value]: https://www.dartdocs.org/documentation/jaguar/latest/jaguar/TextFileFormField/value.html
+[Doc::Request]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Request-class.html
+[Doc::Request::bodyAsFormData]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsFormData.html
+[Doc::StringFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/StringFormField-class.html
+[Doc::BinaryFileFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/BinaryFileFormField-class.html
+[Doc::TextFileFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/TextFileFormField-class.html
+[Doc::StringFormField::value]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/StringFormField/value.html
+[Doc::BinaryFileFormField::value]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/BinaryFileFormField/value.html
+[Doc::TextFileFormField::value]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/TextFileFormField/value.html
