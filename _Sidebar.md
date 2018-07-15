@@ -1,5 +1,5 @@
 * [Example projects](https://github.com/Jaguar-examples)  
-* [Documentation](https://www.dartdocs.org/documentation/jaguar/latest/index.html)
+* [Documentation](https://pub.dartlang.org/documentation/jaguar/latest/)
 
 **Basics**
 * [Route handler](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler)  
