@@ -21,18 +21,11 @@ Field has `Stream<String>` [`value`][Doc::TextFileFormField::value]
 # BinaryFileFormField example
 
 ```dart
-Future<Response<String>> upload(Context ctx) async {
-  Map<String, FormField> body = await ctx.bodyAsFormData();
-  if(body['file'] is! BinaryFormField) {
-    throw new Exception("Invalid data submitted!");
-  }
-  final BinaryFormField fileField = body['file'];
-  // Save the file
-  File file = new File('bin/data/' + fileField.filename);
-  IOSink sink = file.openWrite();
-  await sink.addStream(fileField.value);
-  await sink.close();
-  ...
+Future<Redirect> upload(Context ctx) async {
+  final Map<String, FormField> formData = await ctx.bodyAsFormData();
+  final BinaryFileFormField pic = formData['pic'];
+  await pic.writeTo('bin/data/' + pic.filename);
+  return Redirect(Uri.parse("/"));
 }
 ```
 
