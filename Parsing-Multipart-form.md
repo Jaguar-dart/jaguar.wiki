@@ -22,7 +22,7 @@ Field has `Stream<String>` [`value`][Doc::TextFileFormField::value]
 
 ```dart
 Future<Response<String>> upload(Context ctx) async {
-  Map<String, FormField> body = await ctx.req.bodyAsFormData();
+  Map<String, FormField> body = await ctx.bodyAsFormData();
   if(body['file'] is! BinaryFormField) {
     throw new Exception("Invalid data submitted!");
   }
