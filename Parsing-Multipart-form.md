@@ -1,7 +1,7 @@
-`multipart/form-data` is usually used to upload forms with file fields. Jaguar has built-in support to parse HTTP requests with content type `multipart/form-data`. [`bodyAsFormData`][Doc::Request::bodyAsFormData] method on [`Request`][Doc::Request] object parses the body and returns form-data as `Map<String, FormField>`.
+`multipart/form-data` is usually used to upload forms with file fields. Jaguar has built-in support to parse HTTP requests with content type `multipart/form-data`. [`bodyAsFormData`][Doc::bodyAsFormData] method on [`Request`][Doc::Context] object parses the body and returns the form-data as `Map<String, FormField>`.
 
 ```dart
-Future<Response<String>> updateBook(Context ctx) async {
+Future<Response> updateBook(Context ctx) async {
   Map<String, FormField> body = await ctx.bodyAsFormData();
   ...
 }
@@ -9,7 +9,7 @@ Future<Response<String>> updateBook(Context ctx) async {
 
 # Form fields
 
-[`bodyAsFormData`][Doc::Request::bodyAsFormData] can decode 3 types of form-data fields:
+[`bodyAsFormData`][Doc::bodyAsFormData] can decode 3 types of form-data fields:
 
 1. [`StringFormField`][Doc::StringFormField]  
 Field has `String` [`value`][Doc::StringFormField::value]
@@ -38,8 +38,8 @@ Example showing how to leverage `bodyAsFormData` and `BinaryFormField` to upload
 
 In the [next article](), we will learn about Sessions and managing sessions in Jaguar.
 
-[Doc::Request]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Request-class.html
-[Doc::Request::bodyAsFormData]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsFormData.html
+[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context-class.html
+[Doc::bodyAsFormData]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsFormData.html
 [Doc::StringFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/StringFormField-class.html
 [Doc::BinaryFileFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/BinaryFileFormField-class.html
 [Doc::TextFileFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/TextFileFormField-class.html
