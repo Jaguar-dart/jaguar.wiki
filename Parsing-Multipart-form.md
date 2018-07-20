@@ -2,7 +2,7 @@
 
 ```dart
 Future<Response<String>> updateBook(Context ctx) async {
-  Map<String, FormField> body = await ctx.req.bodyAsFormData();
+  Map<String, FormField> body = await ctx.bodyAsFormData();
   ...
 }
 ```
