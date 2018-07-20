@@ -1,4 +1,4 @@
-`multipart/form-data` is usually used to upload forms with file fields. Jaguar has built-in support to parse HTTP requests with content type `multipart/form-data`. [`bodyAsFormData`][Doc::bodyAsFormData] method on [`Request`][Doc::Context] object parses the body and returns the form-data as `Map<String, FormField>`.
+`multipart/form-data` is usually used to upload forms with file fields. Jaguar has built-in support to parse HTTP requests with content type `multipart/form-data`. [`bodyAsFormData`][Doc::bodyAsFormData] method on [`Context`][Doc::Context] object parses the body and returns the form-data as `Map<String, FormField>`.
 
 ```dart
 Future<Response> updateBook(Context ctx) async {
