@@ -18,7 +18,7 @@ ctx.response.cookies.add(Cookies('token', token));
 
 ## Removing a cookie
 
-Due to how cookies work, it is not possible to remove cookies directly. One must either set the cookie to empty or use expires to remove the cookie. `deleteCookie` member of `Response` class does it for you.
+Due to how cookies work, it is not possible to remove cookies directly. One must either set the cookie to empty or use expires to remove the cookie. [`deleteCookie`][Jaguar::Response::deleteCookie] member of `Response` class does it for you.
 
 For example, to remove a cookie named 'token':
 
@@ -30,4 +30,5 @@ ctx.response.deleteCookie('token');
 [Jaguar::Context::cookies]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/cookies.html
 [Jaguar::Response]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.response/Response-class.html
 [Jaguar::Response::cookies]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.response/Response/cookies.html
+[Jaguar::Response::deleteCookie]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.response/Response/deleteCookie.html
 [Dart:io:Cookie]: https://api.dartlang.org/dev/2.0.0-dev.63.0/dart-io/Cookie-class.html
