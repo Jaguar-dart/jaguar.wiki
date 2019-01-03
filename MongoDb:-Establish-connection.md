@@ -34,13 +34,15 @@ class TodoApi {
 
 ## Establish connection
 
-`jaguar_mongo` package provides `MongoPool` interceptor to establish a connection before the route handler and release the connection after the route handler. It also releases the connection in case of exception in the route chain. `MongoPool` interceptor accepts URL to mongo database.
+`jaguar_mongo` package provides `MongoPool` interceptor to establish a connection. It automatically releases the connection after at the end of the route chain or when an exception occurs. How well behaved! 
+
+`MongoPool` interceptor accepts URL to mongo database.
 
 ```dart
 final mgoPool = MongoPool("mongodb://localhost:27018/todos");
 ```
 
-`MongoPool` can be called directly in the route handler:
+It can be called directly in the route handler:
 
 ```dart
 @GenController(path: '/api/todos')
@@ -56,7 +58,7 @@ class TodoApi extends Controller {
 
 Besides returning the `Db` object directly, it also adds it to the current `Context`'s variables. This makes it possible to obtain the connection from anywhere in the route chain.
 
-Since `mgoPool` is an interceptor, it can be configured to be run with `before` interceptor hook:'
+Since `mgoPool` is an interceptor, it can be configured to be run using `before` interceptor hook:'
 
 ```dart
 @GenController(path: '/api/todos')
