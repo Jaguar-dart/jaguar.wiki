@@ -34,20 +34,42 @@ class TodoApi {
 
 ## Establish connection
 
-`jaguar_mongo` package provides `MongoDB` interceptor to establish a connection before the route handler and release the connection after the route handler. `MongoDB` interceptor accepts URL to mongo database.
+`jaguar_mongo` package provides `MongoPool` interceptor to establish a connection before the route handler and release the connection after the route handler. It also releases the connection in case of exception in the route chain. `MongoPool` interceptor accepts URL to mongo database.
 
 ```dart
-const String mongoUrl = 'mongodb://localhost:27017/myproject'; // MongoDb URL
+final mgoPool = MongoPool("mongodb://localhost:27018/todos");
+```
 
-@Api(path: '/api/todos')
-@WrapOne(#mongo)
-class TodoApi {
-  MongoDB mongo(Context ctx) => new MongoDb(mongoUrl);
+`MongoPool` can be called directly in the route handler:
 
-  @Post()
-  Future<Response<String>> insert(Context ctx) async {
-    final mgo.Db db = ctx.getInput(MongoDB);
-    ...
+```dart
+@GenController(path: '/api/todos')
+class TodoApi extends Controller {
+  @GetJson()
+  Future<List<TodoItem>> getAll(Context ctx) async {
+    final db = await mgoPool(ctx);
+    final coll = db.collection(todoColl);
+    return await coll.find().map(mongoSerializer.fromMap).toList();
+  }
+}
+```
+
+Besides returning the `Db` object directly, it also adds it to the current `Context`'s variables. This makes it possible to obtain the connection from anywhere in the route chain.
+
+Since `mgoPool` is an interceptor, it can be configured to be run with `before` interceptor hook:'
+
+```dart
+@GenController(path: '/api/todos')
+class TodoApi extends Controller {
+  @GetJson()
+  Future<List<TodoItem>> getAll(Context ctx) async {
+    final db = ctx.getVariable<Db>();
+    final coll = db.collection(todoColl);
+    return await coll.find().map(mongoSerializer.fromMap).toList();
+  }
+
+  Future<void> before(Context ctx) async {
+    await mgoPool(ctx);
   }
 }
 ```
