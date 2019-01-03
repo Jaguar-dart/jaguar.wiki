@@ -37,13 +37,10 @@
 
 * MongoDb
   * [Establish connection](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-Establish-connection)
-  * [CRUD operations](https://github.com/Jaguar-dart/jaguar/wiki/MongoDb:-CRUD-operations)
 * PostgreSQL
   * [Establish connection](https://github.com/Jaguar-dart/jaguar/wiki/PostgreSQL:-Establish-connection)
-  * CRUD operations
 * MySQL
   * Establish connection
-  * CRUD operations
 * ORM
 
 ### Security
