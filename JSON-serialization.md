@@ -38,10 +38,10 @@ In this article, we only discussed serializing and deserializing to Dart built-i
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/JSON-PODO-serialization), we will learn how to use `jaguar_serializer` package to serialize any PODO Dart object.
 
-[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context-class.html
-[Doc::Request]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Request-class.html
-[Doc::Response]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Response-class.html
-[Doc::Request::bodyAsJson]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsJson.html
-[Doc::Request::bodyAsJsonMap]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsJsonMap.html
-[Doc::Request::bodyAsJsonList]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsJsonList.html
-[Doc::Response::json]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Response/json.html
+[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context-class.html
+[Doc::Request]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.request/Request-class.html
+[Doc::Response]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.response/Response-class.html
+[Doc::Request::bodyAsJson]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/bodyAsJson.html
+[Doc::Request::bodyAsJsonMap]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/bodyAsJsonMap.html
+[Doc::Request::bodyAsJsonList]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/bodyAsJsonList.html
+[Doc::Response::json]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.response/Response/json.html
