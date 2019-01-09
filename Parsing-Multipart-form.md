@@ -36,7 +36,7 @@ Example showing how to leverage `bodyAsFormData` and `BinaryFormField` to upload
 
 # What's next?
 
-In the [next article](), we will learn about Sessions and managing sessions in Jaguar.
+In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Sessions), we will learn about Sessions and managing sessions in Jaguar.
 
 [Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context-class.html
 [Doc::bodyAsFormData]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/bodyAsFormData.html
