@@ -40,7 +40,13 @@ By default, all HTTP methods are disallowed. [`allowedMethods`]() parameter lets
 
 By default, all origins are disallowed. [`allowedOrigins`]() parameter lets you configure which origins are allowed on this route when a cross- origin request is made. [`allowAllOrigins`]() generously allows requests from all origins.
 
+## Headers
 
+By default, all headers are disallowed. [`allowedHeaders`]() parameter lets you configure which headers are allowed to be sent to this route when a cross- origin request is made. [`allowAllHeaders`]() generously allows all headers to be sent.
+
+## Response headers
+
+By default, all response headers are hidden. [`exposeHeaders`]() parameter lets you configure which response headers are exposed when a cross- origin request is made. [`exposeAllHeaders`]() generously exposes all response headers.
 
 # Examples
 
