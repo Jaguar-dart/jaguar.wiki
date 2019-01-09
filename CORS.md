@@ -1,6 +1,6 @@
 [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing) support for Jaguar is provided by [jaguar_cors](https://pub.dartlang.org/packages/jaguar_cors) package.
 
-jaguar_cors packages provides [`Cors`]() interceptor to add CORS support to routes. `Cors` interceptor is configured by [`CorsOptions`]() class.
+jaguar_cors packages provides [`Cors`](https://pub.dartlang.org/documentation/jaguar_cors/latest/jaguar_cors/Cors-class.html) interceptor to add CORS support to routes. `Cors` interceptor is configured by [`CorsOptions`](https://pub.dartlang.org/documentation/jaguar_cors/latest/jaguar_cors/CorsOptions-class.html) class.
 
 Here is a simple example:
 ```dart
@@ -30,23 +30,23 @@ class Routes extends Controller {
 
 # Configuration
 
-`Cors` interceptor is configured by [`CorsOptions`]() class. `CorsOptions` class provides various fields/parameters to configure which requests are allowed on the route.
+`Cors` interceptor is configured by `CorsOptions` class. `CorsOptions` class provides various fields/parameters to configure which requests are allowed on the route.
 
 ## HTTP method
 
-By default, all HTTP methods are disallowed. [`allowedMethods`]() parameter lets you configure which HTTP methods are allowed on this route when a cross-origin request is made. [`allowAllMethods`]() generously allows all methods. 
+By default, all HTTP methods are disallowed. [`allowedMethods`](https://pub.dartlang.org/documentation/jaguar_cors/latest/jaguar_cors/CorsOptions/allowedMethods.html) parameter lets you configure which HTTP methods are allowed on this route when a cross-origin request is made. [`allowAllMethods`](https://pub.dartlang.org/documentation/jaguar_cors/latest/jaguar_cors/CorsOptions/allowAllMethods.html) generously allows all methods. 
 
 ## Origin
 
-By default, all origins are disallowed. [`allowedOrigins`]() parameter lets you configure which origins are allowed on this route when a cross- origin request is made. [`allowAllOrigins`]() generously allows requests from all origins.
+By default, all origins are disallowed. [`allowedOrigins`](https://pub.dartlang.org/documentation/jaguar_cors/latest/jaguar_cors/CorsOptions/allowedOrigins.html) parameter lets you configure which origins are allowed on this route when a cross- origin request is made. [`allowAllOrigins`](https://pub.dartlang.org/documentation/jaguar_cors/latest/jaguar_cors/CorsOptions/allowAllOrigins.html) generously allows requests from all origins.
 
 ## Headers
 
-By default, all headers are disallowed. [`allowedHeaders`]() parameter lets you configure which headers are allowed to be sent to this route when a cross- origin request is made. [`allowAllHeaders`]() generously allows all headers to be sent.
+By default, all headers are disallowed. [`allowedHeaders`](https://pub.dartlang.org/documentation/jaguar_cors/latest/jaguar_cors/CorsOptions/allowedHeaders.html) parameter lets you configure which headers are allowed to be sent to this route when a cross- origin request is made. [`allowAllHeaders`](https://pub.dartlang.org/documentation/jaguar_cors/latest/jaguar_cors/CorsOptions/allowAllHeaders.html) generously allows all headers to be sent.
 
 ## Response headers
 
-By default, all response headers are hidden. [`exposeHeaders`]() parameter lets you configure which response headers are exposed when a cross- origin request is made. [`exposeAllHeaders`]() generously exposes all response headers.
+By default, all response headers are hidden. [`exposeHeaders`](https://pub.dartlang.org/documentation/jaguar_cors/latest/jaguar_cors/CorsOptions/exposeHeaders.html) parameter lets you configure which response headers are exposed when a cross- origin request is made. [`exposeAllHeaders`](https://pub.dartlang.org/documentation/jaguar_cors/latest/jaguar_cors/CorsOptions/exposeAllHeaders.html) generously exposes all response headers.
 
 # Examples
 
