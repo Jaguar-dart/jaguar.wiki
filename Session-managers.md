@@ -48,7 +48,7 @@ It provides option to sign and verify session data for security against tamperin
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/What-is-JWT-token%3F), we will learn what a JWT tokens  is.
 
-[Doc::JaguarSessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/JaguarSessionManager-class.html
-[Doc::Jaguar]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Jaguar-class.html
-[Doc::SessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/SessionManager-class.html
-[Doc::Jaguar::sessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Jaguar/sessionManager.html
+[Doc::JaguarSessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.session/JaguarSessionManager-class.html
+[Doc::Jaguar]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.serve/Jaguar-class.html
+[Doc::SessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.session/SessionManager-class.html
+[Doc::Jaguar::sessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.serve/Jaguar/sessionManager.html
