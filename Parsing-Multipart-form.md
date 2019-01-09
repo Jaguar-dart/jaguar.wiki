@@ -38,11 +38,11 @@ Example showing how to leverage `bodyAsFormData` and `BinaryFormField` to upload
 
 In the [next article](), we will learn about Sessions and managing sessions in Jaguar.
 
-[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context-class.html
-[Doc::bodyAsFormData]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsFormData.html
-[Doc::StringFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/StringFormField-class.html
-[Doc::BinaryFileFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/BinaryFileFormField-class.html
-[Doc::TextFileFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/TextFileFormField-class.html
-[Doc::StringFormField::value]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/StringFormField/value.html
-[Doc::BinaryFileFormField::value]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/BinaryFileFormField/value.html
-[Doc::TextFileFormField::value]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/TextFileFormField/value.html
+[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context-class.html
+[Doc::bodyAsFormData]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/bodyAsFormData.html
+[Doc::StringFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.request/StringFormField-class.html
+[Doc::BinaryFileFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.request/BinaryFileFormField-class.html
+[Doc::TextFileFormField]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.request/TextFileFormField-class.html
+[Doc::StringFormField::value]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.request/StringFormField/value.html
+[Doc::BinaryFileFormField::value]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.request/BinaryFileFormField/value.html
+[Doc::TextFileFormField::value]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.request/TextFileFormField/value.html
