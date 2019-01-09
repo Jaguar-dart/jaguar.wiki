@@ -27,8 +27,8 @@ In this article, we saw how to invoke a route handler when the request uri exact
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Powerful-path-matching), *Path matching*, we will learn to take advantage of Jaguar's powerful path matching techniques to invoke route handlers based on regular expressions and globs.
 
-[Doc::Request]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Request-class.html
-[Doc::Response]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Response-class.html
-[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context-class.html
-[Doc::Context::Req]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/req.html
-[Doc::RouteHandler]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/RouteHandler.html
+[Doc::Request]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.request/Request-class.html
+[Doc::Response]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.response/Response-class.html
+[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context-class.html
+[Doc::Context::Req]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/req.html
+[Doc::RouteHandler]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.mux/RouteHandler.html
