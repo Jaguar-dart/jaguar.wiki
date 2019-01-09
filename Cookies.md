@@ -2,7 +2,7 @@
 
 Cookies sent by the client can be read from the request using [`cookies`][Jaguar::Context::cookies] member of [`Context`][Jaguar::Context] object. It exposes cookies as a `Map` of cookie name to [`Cookie`][Dart:io:Cookie].
 
-```
+```dart
 String token = ctx.cookies['token']?.value;
 ```
 
@@ -10,7 +10,7 @@ String token = ctx.cookies['token']?.value;
 
 A new cookie can be set or an old cookie updated using [`cookies`][Jaguar::Response::cookies] member of [`Response`][Jaguar::Response] object. It exposes cookies as a list of [`Cookie`][Dart:io:Cookie].
 
-```
+```dart
 ctx.response.cookies.add(Cookies('token', token));
 ```
 
@@ -22,7 +22,7 @@ Due to how cookies work, it is not possible to remove cookies directly. One must
 
 For example, to remove a cookie named 'token':
 
-```
+```dart
 ctx.response.deleteCookie('token');
 ```
 
