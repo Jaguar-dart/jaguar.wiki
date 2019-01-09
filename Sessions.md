@@ -84,10 +84,10 @@ In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Session-manager
 
 Alternatively, readers can jump ahead to Authentication article.
 
-[Doc::Session]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Session-class.html
-[Doc::Session::add]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Session/add.html
-[Doc::Session::addAll]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Session/addAll.html
-[Doc::Session::remove]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Session/remove.html
-[Doc::Session::clear]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Session/clear.html
-[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context-class.html
-[Doc::Context::session]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/session.html
+[Doc::Session]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.session/Session-class.html
+[Doc::Session::add]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.session/Session/add.html
+[Doc::Session::addAll]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.session/Session/addAll.html
+[Doc::Session::remove]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.session/Session/remove.html
+[Doc::Session::clear]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.session/Session/clear.html
+[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context-class.html
+[Doc::Context::session]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/session.html
