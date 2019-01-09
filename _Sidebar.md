@@ -7,6 +7,7 @@
 * [Path parameters](https://github.com/Jaguar-dart/jaguar/wiki/Path-parameters)  
 * [Query parameters](https://github.com/Jaguar-dart/jaguar/wiki/Query-parameters)  
 * [Serving static files](https://github.com/Jaguar-dart/jaguar/wiki/Serving-static-files)  
+* [Cookies](https://github.com/Jaguar-dart/jaguar/wiki/Cookies)
 
 **Serialization**
 
