@@ -48,6 +48,6 @@ By default, `JwtSession` uses `SessionIoAuthHeader`.
 
 > TODO
 
-[SessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/SessionManager-class.html
+[SessionManager]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.session/SessionManager-class.html
 [JwtConfig]: https://pub.dartlang.org/documentation/jaguar_session_jwt/latest/jaguar_session/JwtConfig-class.html
 [JwtValidationConfig]: https://pub.dartlang.org/documentation/jaguar_session_jwt/latest/jaguar_session/JwtValidationConfig-class.html
