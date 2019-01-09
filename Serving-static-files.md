@@ -42,4 +42,4 @@ Contains a full working example showcasing different ways in which static files 
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/JSON-serialization), learn how to write JSON REST API calls using built-in Jaguar serialization features.
 
-[Docs::Jaguar::staticFiles]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Muxable/staticFiles.html
+[Docs::Jaguar::staticFiles]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.mux/Muxable/staticFiles.html
