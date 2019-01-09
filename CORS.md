@@ -4,11 +4,11 @@ jaguar_cors packages provides [`Cors`]() interceptor to add CORS support to rout
 
 Here is a simple example:
 ```
-    final options = CorsOptions(
-        allowedOrigins: ['http://example.com', 'http://example1.com'],
-        allowAllMethods: true,
-        allowAllHeaders: true);
-    server.get('/origins', (_) => 'origins', before: [Cors(options)]);
+final options = CorsOptions(
+    allowedOrigins: ['http://example.com', 'http://example1.com'],
+    allowAllMethods: true,
+    allowAllHeaders: true);
+server.get('/origins', (_) => 'origins', before: [Cors(options)]);
 ```
 
 `jaguar_cors` package exposes a convenience method `cors` for usage in Jaguar `Controller`s:
@@ -27,4 +27,25 @@ class Routes extends Controller {
   }
 }
 ```
-> TODO
+
+# Configuration
+
+`Cors` interceptor is configured by [`CorsOptions`]() class. `CorsOptions` class provides various fields/parameters to configure which requests are allowed on the route.
+
+## HTTP method
+
+By default, all HTTP methods are disallowed. [`allowedMethods`]() parameter lets you configure which HTTP methods are allowed on this route when a cross-origin request is made. [`allowAllMethods`]() generously allows all methods. 
+
+## Origin
+
+By default, all origins are disallowed. [`allowedOrigins`]() parameter lets you configure which origins are allowed on this route when a cross- origin request is made. [`allowAllOrigins`]() generously allows requests from all origins.
+
+
+
+# Examples
+
++ [CORS example application](https://github.com/jaguar-examples/cors)
+
+# Whats next?
+
+While you are at security, take a look at how Jaguar solves [`HTTPS`](https://github.com/Jaguar-dart/jaguar/wiki/HTTPS).
