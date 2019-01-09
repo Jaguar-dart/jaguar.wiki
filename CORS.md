@@ -3,7 +3,7 @@
 jaguar_cors packages provides [`Cors`]() interceptor to add CORS support to routes. `Cors` interceptor is configured by [`CorsOptions`]() class.
 
 Here is a simple example:
-```
+```dart
 final options = CorsOptions(
     allowedOrigins: ['http://example.com', 'http://example1.com'],
     allowAllMethods: true,
@@ -12,7 +12,7 @@ server.get('/origins', (_) => 'origins', before: [Cors(options)]);
 ```
 
 `jaguar_cors` package exposes a convenience method `cors` for usage in Jaguar `Controller`s:
-```
+```dart
 @GenController(path: '/api')
 class Routes extends Controller {
   @HttpMethod(methods: const ['POST', 'OPTIONS'])
