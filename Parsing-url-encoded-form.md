@@ -16,6 +16,6 @@ Example showcasing usage of x-www-form-urlencoded in Jaguar.
 
 In the [next article](https://github.com/Jaguar-dart/jaguar/wiki/Parsing-Multipart-form), learn how to decode Multipart forms using Jaguar.
 
-[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context-class.html
-[Doc::Request]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Request-class.html
-[Doc::Request::bodyAsUrlEncodedForm]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar/Context/bodyAsUrlEncodedForm.html
+[Doc::Context]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context-class.html
+[Doc::Request]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.http.request/Request-class.html
+[Doc::Request::bodyAsUrlEncodedForm]: https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/bodyAsUrlEncodedForm.html
