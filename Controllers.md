@@ -1,0 +1,1 @@
+Controllers are a declarative way to write route handlers in Jaguar (as an alternative to mux-based routers).
