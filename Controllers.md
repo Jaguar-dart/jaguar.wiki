@@ -56,3 +56,7 @@ main() async {
 ## Source generated
 
 > TODO
+
+# Examples and tutorials
+
++ [Controllers example using reflection](https://github.com/jaguar-examples/boilerplate/blob/master/bin/server.dart)
