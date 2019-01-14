@@ -13,7 +13,7 @@ class LibraryApi extends Controller {
 }
 ```
 
-## Interceptors
+# Interceptors
 
 `Controller` class's [`before`](https://pub.dartlang.org/documentation/jaguar/latest/http_controller_controller/Controller/before.html) method is called before any of the route handlers in the controller is executed. Here, you can directly execute other interceptors, register interceptors to be executed before or after the route handler execution using [`before`](https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/before.html) and [`after`](https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/after.html) methods of `Context` class.
 
@@ -31,7 +31,7 @@ class LibraryApi extends Controller {
 }
 ```
 
-## Adding your controller to the server
+# Adding your controller to the server
 
 There are two ways to add your controller class to Jaguar server:
 
@@ -40,7 +40,7 @@ There are two ways to add your controller class to Jaguar server:
 
 Reflection is easier of the two methods to add Controllers to Jaguar server, so it is best to use when you are getting started with Jaguar. Source generated method however performs slightly better.
 
-### Reflected
+## Reflected
 
 [`jaguar_reflect`](https://pub.dartlang.org/packages/jaguar_reflect) package provides [`reflect`](https://pub.dartlang.org/documentation/jaguar_reflect/latest/jaguar_reflect/reflect.html) method which can be used to compile [`Route`](https://pub.dartlang.org/documentation/jaguar/latest/jaguar.mux/Route-class.html) specs from your controller class. The returned Route specs can be added to Jaguar server using the [`add`](https://pub.dartlang.org/documentation/jaguar/latest/jaguar.mux/GroupBuilder/add.html) method.
 
@@ -54,11 +54,11 @@ main() async {
 }
 ```
 
-### Source generated
+## Source generated
 
 Source generation method uses Dart's build system to generate Route spec for your Controller.
 
-#### Add dependencies:
+### Add dependencies:
 
 `jaguar_generator` package is used to source generate `Route` spec for your controller using `build_runner` package.
 
@@ -72,7 +72,7 @@ dev_dependencies:
   jaguar_generator:
 ```
 
-#### Add part directive
+### Add part directive
 
 The generated file shall be included using the part directive. The generated file will be named same as the original file with the extension `.jroutes.dart`.
 
@@ -81,7 +81,7 @@ The generated file shall be included using the part directive. The generated fil
 part 'example.jroutes.dart';
 ```
 
-#### Generate Controller installer
+### Generate Controller installer
 
 Run `build_runner` to generate.
 
