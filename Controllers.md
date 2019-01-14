@@ -56,6 +56,8 @@ main() async {
 
 ### Source generated
 
+Source generation method uses Dart's build system to generate Route spec for your Controller.
+
 #### Add dependencies:
 
 `jaguar_generator` package is used to source generate `Route` spec for your controller using `build_runner` package.
