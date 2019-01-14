@@ -13,6 +13,24 @@ class LibraryApi extends Controller {
 }
 ```
 
+## Interceptors
+
+`Controller` class's `before` method is called before any of the route handlers in the controller is executed. Here, you can directly execute other interceptors, register interceptors to be executed before or after the route handler execution using `before` and `after` methods of `Context` class.
+
+```dart
+@GenController(path: '/library')
+class LibraryApi extends Controller {
+  @Get(path: '/all')
+  Future<List<Book>> getAll(Context ctx) => books;
+
+  Future<void> before(Context ctx) async {
+    await mongoPool(ctx);
+    await Authorizer.authorize(ctx);
+    ctx.after((_) => print("After"));
+  }
+}
+```
+
 Controllers help to organize related routes into groups.
 
 ## Reflected
