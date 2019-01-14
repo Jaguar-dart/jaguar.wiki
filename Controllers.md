@@ -31,8 +31,6 @@ class LibraryApi extends Controller {
 }
 ```
 
-Controllers help to organize related routes into groups.
-
 ## Reflected
 
 Reflected easier of the two methods to add Controllers to Jaguar server, so it is best to use when you are getting started with Jaguar.
