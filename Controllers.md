@@ -15,7 +15,7 @@ class LibraryApi extends Controller {
 
 ## Interceptors
 
-`Controller` class's `before` method is called before any of the route handlers in the controller is executed. Here, you can directly execute other interceptors, register interceptors to be executed before or after the route handler execution using [`before`](https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/before.html) and [`after`](https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/after.html) methods of `Context` class.
+`Controller` class's [`before`](https://pub.dartlang.org/documentation/jaguar/latest/http_controller_controller/Controller/before.html) method is called before any of the route handlers in the controller is executed. Here, you can directly execute other interceptors, register interceptors to be executed before or after the route handler execution using [`before`](https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/before.html) and [`after`](https://pub.dartlang.org/documentation/jaguar/latest/jaguar.src.http.context/Context/after.html) methods of `Context` class.
 
 ```dart
 @GenController(path: '/library')
