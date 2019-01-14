@@ -1,4 +1,4 @@
-Controllers are declarative way to write route handlers in Jaguar (as an alternative to [mux-based](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler) routing). Each route handler is implemented as a method in the Controller class. The route handlers shall be annotated with one of the HTTP method annotations for Jaguar to recognize them. 
+Controllers are declarative way to write route handlers in Jaguar (as an alternative to [mux-based](https://github.com/Jaguar-dart/jaguar/wiki/Route-handler) routing). Each route handler is implemented as a method in the Controller class. The route handlers shall be annotated with one of the HTTP method annotations for Jaguar to recognize them. The controller class itself shall be annotated with `GenController`.
 
 ```dart
 @GenController(path: '/library')
