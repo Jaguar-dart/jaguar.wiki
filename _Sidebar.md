@@ -10,6 +10,7 @@
 * [Cookies](https://github.com/Jaguar-dart/jaguar/wiki/Cookies)
 * [Controller](https://github.com/Jaguar-dart/jaguar/wiki/Controllers)
 * [Parameter binding](https://github.com/Jaguar-dart/jaguar/wiki/Binding)
+* [Hot reload](https://github.com/Jaguar-dart/jaguar/wiki/Hotreload)
 
 **Serialization**
 
