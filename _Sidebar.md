@@ -54,6 +54,11 @@
   * [Let's Encrypt](https://github.com/Jaguar-dart/jaguar/wiki/Let's-encrypt)
 * [CORS](https://github.com/Jaguar-dart/jaguar/wiki/CORS)
 
+### Real time
+
+* Server sent events (SSE)
+* Websockets
+
 ### Deployment
 
 * systemd
